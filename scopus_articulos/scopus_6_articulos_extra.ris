@@ -1,0 +1,275 @@
+TY  - JOUR
+AU  - Amin, R.R.H.
+AU  - Ahmed, D.H.
+TI  - Comparative Analysis of Flexiwan, OPNSense, and pfSense Cybersecurity Mechanisms in MPLS / SD-WAN Architectures
+PY  - 2024
+T2  - Passer Journal of Basic and Applied Sciences
+VL  - 6
+IS  - 1
+SP  - 27
+EP  - 32
+DO  - 10.24271/PSR.2023.390989.1295
+UR  - https://www.scopus.com/pages/publications/85182575612?origin=resultslist
+AD  - Department of Network, Computer Sciences Institute, Sulaimani Polytechnic University, Kurdistan Region, Sulaymaniyah, Iraq
+AD  - Department of Computer Science, College of Science, University of Garmian, Kurdistan Region, Kalar, Iraq
+AB  - SD-WAN, a software-defined network used in wide area networks, has grown in popularity among major corporations with geographically spread operations. Given the high prices of WAN connections, the key objective is to employ software-based solutions to offer a cost-effective balance. However, the proliferation of SD-WAN solutions from many vendors and open-sources has led in a rise in the number of threats and vulnerabilities to the technology. This research compares three popular open-source firewall solutions inside a certain design and examines cyber-attack vectors within the SD-WAN architecture using Graphical Network Simulator-3 (GNS3) software simulations. The presented topology consists of three branches, each of which employs one of the suggested firewalls, Flexiwan, OPNSense, or pfSense, and is linked by Multiprotocol Label Switching (MPLS), Virtual Private Network (VPN) and Internet Protocol Security (IPSec) tunnels. The research concludes that the solutions mentioned provide similar mechanisms for security, including confidentiality, integrity, and availability. Simulation results show that these open-source firewalls provide in-depth security features for SD-WAN architectures and can be implemented in such environments. However, the three solutions have vulnerabilities, which can be handled as long as they offer tools for adaptation because they are open-source and can be improved in future batches and updates within their community. © 2023 Totem Publisher, Inc. All rights reserved.
+KW  - Flexiwan
+KW  - Ipsec
+KW  - MPLS
+KW  - Open-Source Firewalls
+KW  - Opnsense
+KW  - Pfsense
+KW  - SD-WAN
+PB  - University of Garmian
+SN  - 27065944 (ISSN)
+LA  - English
+J2  - Passer. J. Basic. Appl. Sci.
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85182575612
+N1  - Export Date: 28 November 2026
+N1  - Cited By: 8
+N1  - Correspondence Address: R.R.H. Amin; Department of Network, Computer Sciences Institute, Sulaimani Polytechnic University, Sulaymaniyah, Kurdistan Region, Iraq
+ER  -
+
+TY  - CONF
+AU  - Gajula, M.R.
+AU  - Vassilakis, V.G.
+TI  - Evaluating the Performance Open-Source Vulnerability Scanners
+PY  - 2024
+T2  - 2024 14th International Symposium on Communication Systems, Networks and Digital Signal Processing, CSNDSP 2024
+SP  - 377
+EP  - 382
+DO  - 10.1109/CSNDSP60683.2024.10636578
+UR  - https://www.scopus.com/pages/publications/85203682615?origin=resultslist
+AD  - LuminVibe, London, United Kingdom
+AD  - University of York, Department of Computer Science, York, United Kingdom
+AB  - The increasing complexity of cyber threats necessitates powerful and versatile vulnerability assessment tools. This study evaluates the performance and efficiency of leading open-source cybersecurity scanners - OpenVAS, ZAP, Nessus, Nikto, and Nmap - in various network environments, including sophisticated cloud infrastructures and more constrained local PC setups. Utilizing platforms such as AWS, Microsoft Azure, and Linode, the research provides insights into how different environments impact the effectiveness of these tools. A key finding is the significant influence of network resources on the efficacy of scanners, underscoring the critical need for cybersecurity practitioners to consider the specific characteristics of their network environment when selecting tools. Through data collection and analysis, the capabilities of each tool are illuminated, offering valuable guidance for more effective denlovment of these tools.  © 2024 IEEE.
+KW  - Nessus
+KW  - Nikto
+KW  - Nmap
+KW  - OpenVas
+KW  - performance evaluation
+KW  - vulnerability scanners
+KW  - ZAP
+KW  - Cyber attacks
+KW  - Cyber security
+KW  - Nessus
+KW  - Nikto
+KW  - Nmap
+KW  - Open-source
+KW  - Openvas
+KW  - Performance
+KW  - Performances evaluation
+KW  - Vulnerability scanner
+KW  - ZAP
+KW  - Cloud platforms
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 979-835034874-3 (ISBN)
+LA  - English
+J2  - Int. Symp. Commun. Syst., Networks Digit. Signal Process., CSNDSP
+M3  - Conference paper
+DB  - Scopus
+N1  - EID: 2-s2.0-85203682615
+N1  - Export Date: 28 November 2026
+N1  - Cited By: 2
+N1  - Conference name: 14th International Symposium on Communication Systems, Networks and Digital Signal Processing, CSNDSP 2024
+N1  - Conference date: 17 July 2024 through 19 July 2024
+N1  - Conference code: 202053
+ER  -
+
+TY  - JOUR
+AU  - Tripathi, R.
+AU  - Sivaraman, V.
+AU  - Tamarapalli, V.
+TI  - Distributed Cost-Aware Fault-Tolerant Load Balancing in Geo-Distributed Data Centers
+PY  - 2022
+T2  - IEEE Transactions on Green Communications and Networking
+VL  - 6
+IS  - 1
+SP  - 472
+EP  - 483
+DO  - 10.1109/TGCN.2021.3107915
+UR  - https://www.scopus.com/pages/publications/85113904928?origin=resultslist
+AD  - Department of Information Technology, National Institute of Technology Raipur, Raipur, 492010, India
+AD  - Department of Electrical and Computer Engineering, National University of Singapore, Singapore
+AD  - Department of Computer Science and Engineering, Indian Institute of Technology Guwahati, Guwahati, 781039, India
+AB  - Many critical e-commerce and financial services running on distributed data centers require high availability. Recent surveys show that the frequency and duration of failures (either partial or complete) at a data center are increasing over the years. However, most of the literature does not address fault-tolerance in data centers. In this paper, we address the problem of load balancing in fault-tolerant data centers while minimizing the operating cost (due to energy consumption). We formally model the problem using linear optimization and propose a distributed two-stage algorithm to solve it. In the first stage, the proposed workload shifting algorithm distributes the load on a failed data center across the remaining ones with a marginal increase in the operating cost. Subsequently, the min-cost network flow model is used to derive a request mapping policy, where the quality of service (QoS) requirements are considered using a set of constraints on the delay. We evaluate the proposed algorithms using real-world data for the demand and the energy consumption cost (both brown and green energy). Results show that the proposed algorithm has low computational complexity, yet exactly gives the cost obtained by the global optimal solution.  © 2017 IEEE.
+KW  - Data centre
+KW  - Fault tolerance
+KW  - Fault tolerant systems
+KW  - Optimization
+KW  - Renewable energies
+KW  - Energy utilization
+KW  - Fault tolerance
+KW  - Linear programming
+KW  - Operating costs
+KW  - Quality of service
+KW  - Financial service
+KW  - Global optimal solutions
+KW  - High availability
+KW  - Linear optimization
+KW  - Low computational complexity
+KW  - Network flow model
+KW  - Qualityof-service requirement (QoS)
+KW  - Two-stage algorithm
+KW  - Green computing
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 24732400 (ISSN)
+LA  - English
+J2  - IEEE Trans. Green Commun. Networking
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85113904928
+N1  - Export Date: 28 November 2026
+N1  - Cited By: 11
+N1  - Correspondence Address: V. Tamarapalli; Department of Computer Science and Engineering, Indian Institute of Technology Guwahati, Guwahati, 781039, India
+ER  -
+
+TY  - JOUR
+AU  - Whitelaw, F.
+AU  - Riley, J.
+AU  - Elmrabit, N.
+TI  - A Review of the Insider Threat, a Practitioner Perspective Within the U.K. Financial Services
+PY  - 2024
+T2  - IEEE Access
+VL  - 12
+SP  - 34752
+EP  - 34768
+DO  - 10.1109/ACCESS.2024.3373265
+UR  - https://www.scopus.com/pages/publications/85187393468?origin=resultslist
+AD  - Glasgow Caledonian University, Glasgow School for Business and Society, Glasgow, G4 0BA, United Kingdom
+AD  - Glasgow Caledonian University, Scotland, School of Computing, Engineering and Built Environment, Department of Cyber Security and Networks, Glasgow, G4 0BA, United Kingdom
+AB  - The insider threat within organisational cybersecurity continues to be of great concern globally. The current insider threat detection strategies are acknowledged as ineffective, evidenced by the increased reported events in high-profile insider threats and cyber data loss cases borne from insider and privilege misuse. The impact of insider incidents on Financial Service (FS) organisations is vast, operationally disruptive, and costly from a regulatory, financial, and reputational perspective. Many United Kingdom (UK) FS organisations have invested in insider risk programmes, but there is no sign of the insider threat diminishing. This paper will address the following research questions: 1) What factors influence employees to become malicious insider threats and apply this to employees working within the UK? 2) What preventative measures could be effectively operationalised within UK FS organisations to prevent malicious insider attacks? A literature review was conducted, reviewing 54 articles in peer-reviewed journals. Additional and relevant articles were incorporated to enrich the review, further substantiating the academic currency and context of the study. The review reveals five primary emerging insider threat themes, subsequently discussed and including behavioural indicators, information security behaviours, technical controls, insider threat strategies, and regulation. Throughout the literature review, one primary challenge highlighted the lack of articles published concerning the FS industry; however, the studies reviewed were relevant, appropriate, and applied across this review. Furthermore, the review also considers outcomes from a practitioner's perspective, offering insights into the limitations of insider threat approaches and strategies and offering potential recommendations.  © 2013 IEEE.
+KW  - Financial services
+KW  - insider threat
+KW  - insider threat strategies
+KW  - Cybersecurity
+KW  - Finance
+KW  - Risk assessment
+KW  - Financial managements
+KW  - Financial service
+KW  - Fraud
+KW  - Insider Threat
+KW  - Insider threat strategy
+KW  - Predictive models
+KW  - Psychology
+KW  - Risks management
+KW  - Threat assessment
+KW  - Risk management
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 21693536 (ISSN)
+LA  - English
+J2  - IEEE Access
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85187393468
+N1  - Export Date: 28 November 2026
+N1  - Cited By: 28
+N1  - Correspondence Address: N. Elmrabit; Glasgow Caledonian University, Scotland, School of Computing, Engineering and Built Environment, Department of Cyber Security and Networks, Glasgow, G4 0BA, United Kingdom
+ER  -
+
+TY  - JOUR
+AU  - Cui, J.
+AU  - Liu, W.
+AU  - Huang, J.
+AU  - Yang, L.T.
+TI  - ADS: Leveraging Approximate Data for Efficient Data Sanitization in SSDs
+PY  - 2022
+T2  - IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+VL  - 41
+IS  - 6
+SP  - 1771
+EP  - 1784
+DO  - 10.1109/TCAD.2021.3100274
+UR  - https://www.scopus.com/pages/publications/85111597880?origin=resultslist
+AD  - Huazhong University of Science and Technology, School of Computer Science and Technology, Hubei, Wuhan, 430074, China
+AD  - Xi'an Jiaotong University, School of Electronic and Information Engineering, Xi'an, 710049, China
+AD  - Huazhong University of Science and Technology, School of Computer Science and Technology, Hubei, Wuhan, 430074, China
+AD  - St. Francis Xavier University, Department of Computer Science, Antigonish, B2G 2W5, NS, Canada
+AB  - NAND flash memory has been widely adopted in emerging storage systems. To ensure data security, the support of data sanitization in NAND flash memory-based storage systems is widely employed. Although some existing studies made efforts in employing encryption-based, erasure-based, and scrubbing-based secure deletion approaches to achieve the security requirement, they suffer from the risk of being deciphered, the severe performance, and the scrubbing disturbance problems. Meanwhile, 3-D NAND flash technology, which stacks flash cells in vertical direction, is gaining traction in the modern systems. This made the problems more severe because of the increased number of scrubbing disturbance directions in 3-D NAND flash memory. To address the above issue, this work proposes an approximate-data-aware data sanitization scheme (ADS) with the assistance of the error-resilient data of modern applications, which guarantees the highest degree of security for security-sensitive data sanitization (i.e., storage systems do not keep any old version of secure data once secure data are updated). ADS classifies request data into approx-secure (AS), precise-secure (PS), approx-unsecure (AU), and precise-unsecure (PU) data by considering two factors, including data error resilience and data privacy. Then, a novel data allocation strategy is proposed to selectively interleave secure data and approximate data within the flash blocks, which creates the scrubbing friendly data patterns to minimize the overhead of secure deletion. Our experimental results show that ADS reduces the average secure deletion latency by 58.93% over the state of the art.  © 1982-2012 IEEE.
+KW  - Approximate storage
+KW  - error-tolerant application
+KW  - NAND flash memory
+KW  - sanitization
+KW  - scrubbing
+KW  - secure deletion
+KW  - Cryptography
+KW  - Deceleration
+KW  - Memory architecture
+KW  - NAND circuits
+KW  - Privacy by design
+KW  - 3-d nand flash memory
+KW  - Data allocation
+KW  - Error-resilient
+KW  - Modern applications
+KW  - NAND flash memory
+KW  - Security requirements
+KW  - State of the art
+KW  - Vertical direction
+KW  - Flash memory
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 02780070 (ISSN)
+LA  - English
+J2  - IEEE Trans Comput Aided Des Integr Circuits Syst
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85111597880
+N1  - Export Date: 28 November 2026
+N1  - Cited By: 13
+N1  - Correspondence Address: J. Cui; Huazhong University of Science and Technology, School of Computer Science and Technology, Wuhan, Hubei, 430074, China
+N1  - CODEN: ITCSD
+ER  -
+
+TY  - JOUR
+AU  - Chen, J.
+AU  - Zhan, Z.
+AU  - He, K.
+AU  - Du, R.
+AU  - Wang, D.
+AU  - Liu, F.
+TI  - XAuth: Efficient Privacy-Preserving Cross-Domain Authentication
+PY  - 2022
+T2  - IEEE Transactions on Dependable and Secure Computing
+VL  - 19
+IS  - 5
+SP  - 3301
+EP  - 3311
+DO  - 10.1109/TDSC.2021.3092375
+UR  - https://www.scopus.com/pages/publications/85112619000?origin=resultslist
+AD  - The School of Cyber Science and Engineering, Wuhan University, Wuhan, 430072, China
+AD  - The Huawei, Guangdong, Shenzhen, 518129, China
+AB  - It is well known that each Public Key Infrastructure (PKI) system forms a closed security domain and only recognizes certificates in its own domain (such as medical systems, financial systems, and 5G networks). When users need to access services in other domains, their identities often cannot be recognized or PKI systems require extremely complex operations to authenticate the users' identities. This is the cross-domain authentication problem. The distributed consensus feature of blockchain provides a technical approach to solve this problem. However, there are some unresolved problems in existing blockchain-based schemes. On one hand, due to the low throughput of blockchain systems, the response speed may be insufferable when the number of cross-domain authentication requirements becomes enormous. On the other hand, these schemes insufficiently consider the privacy risk in the cross-domain scenario. In this article, we propose an efficient privacy-preserving cross-domain authentication scheme called XAuth that is integrated naturally with the existing PKI and Certificate Transparency (CT) systems. Specifically, we design a lightweight correctness verification protocol based on Multiple Merkle Hash Tree for rapid response. To protect users' privacy, we present an anonymous authentication protocol for cross-domain authentication. The security analysis and experimental results demonstrate that XAuth is secure and efficient.  © 2004-2012 IEEE.
+KW  - blockchain
+KW  - Cross-domain authentication
+KW  - privacy-preserving
+KW  - public key infrastructure
+KW  - 5G mobile communication systems
+KW  - Blockchain
+KW  - Computer architecture
+KW  - Data privacy
+KW  - Network architecture
+KW  - Network security
+KW  - Public key cryptography
+KW  - Risk perception
+KW  - Block-chain
+KW  - Cross-domain authentication
+KW  - Privacy
+KW  - Privacy preserving
+KW  - Public key infrastructure
+KW  - Public key infrastructure systems
+KW  - Public keys
+KW  - Security
+KW  - Security domains
+KW  - Authentication
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 15455971 (ISSN)
+LA  - English
+J2  - IEEE Trans. Dependable Secure Comput.
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85112619000
+N1  - Export Date: 28 November 2026
+N1  - Cited By: 109
+N1  - Correspondence Address: K. He; The School of Cyber Science and Engineering, Wuhan University, Wuhan, 430072, China
+ER  -

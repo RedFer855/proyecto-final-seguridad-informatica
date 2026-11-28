@@ -1,0 +1,6 @@
+# gitleaks para el proyecto final de Seguridad Informática.
+# Si marca un secreto real: se rota y se quita. Nunca se agrega una excepción para dejarlo pasar.
+title = "proyecto-final-seguridad"
+
+[extend]
+useDefault = true

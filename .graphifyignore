@@ -1,0 +1,17 @@
+# Graphify: qué NO entra al grafo (sintaxis gitignore)
+contexto/.control/
+contexto/.obsidian/
+graphify-out/
+node_modules/
+scripts/
+# Generados, plantillas y apuntadores: duplican o no aportan
+contexto/INDEX*.md
+contexto/_plantillas/
+CLAUDE.md
+GEMINI.md
+# Binarios y exportaciones
+*.pdf
+*.docx
+*.ris
+*.png
+*.drawio

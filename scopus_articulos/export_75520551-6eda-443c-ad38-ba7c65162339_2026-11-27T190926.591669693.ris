@@ -1,0 +1,194 @@
+TY  - CONF
+AU  - Tavara, E.
+AU  - Huamán Monzón, F.
+AU  - Tupia, M.
+TI  - Guidance for Cybersecurity and Data Privacy Risk Analysis for Compliance Assurance of Banking Entities
+PY  - 2026
+T2  - Smart Innovation, Systems and Technologies
+VL  - 462 SIST
+SP  - 110
+EP  - 122
+DO  - 10.1007/978-3-032-10947-7_10
+UR  - https://www.scopus.com/pages/publications/105027323985?origin=resultslist
+AD  - Pontificia Universidad Católica del Perú, Av. Universitaria 1801, San Miguel, Lima, Peru
+AB  - This study presents a comprehensive guide for cybersecurity and data privacy risk analysis, aimed at strengthening regulatory compliance in Peruvian banking entities. Utilizing the NIST CSF 2.0 and NIST SP 800-37 frameworks, it precisely identifies the set of regulatory obligations as well as the vulnerabilities and threats impacting the information assets of financial institutions. The proposed methodology encompasses everything from risk identification and assessment to the design of specific security controls, enabling entities to anticipate and effectively respond to the ever-changing dynamics of the digital and regulatory environments. The obtained results demonstrate that the implementation of this guide not only optimizes risk management but also serves as a strategic tool to ensure the integrity, confidentiality, and availability of information. In this regard, the study highlights the importance of adopting a proactive and systematic approach that fosters resilience and innovation within the banking sector. This work stands as a significant contribution, offering precise guidelines that encourage institutions to transform their security practices and prepare for the technological challenges of the future. © The Author(s), under exclusive license to Springer Nature Switzerland AG 2026.
+KW  - Banking Entities
+KW  - Banks
+KW  - Compliance
+KW  - Cybersecurity
+KW  - Data Privacy
+KW  - Information Security
+KW  - Risk Management
+KW  - Banking
+KW  - Cybersecurity
+KW  - Data privacy
+KW  - Information management
+KW  - Regulatory compliance
+KW  - Risk analysis
+KW  - Risk assessment
+KW  - Banking entity
+KW  - Compliance
+KW  - Compliance assurance
+KW  - Cyber security
+KW  - Financial institution
+KW  - Information assets
+KW  - Privacy risks
+KW  - Regulatory obligations
+KW  - Risk analyze
+KW  - Risks management
+KW  - Risk management
+A2  - Rocha A.
+A2  - Vaseashta A.
+A2  - Fajardo-Toro C.H.
+A2  - Riola J.M.
+PB  - Springer Science and Business Media Deutschland GmbH
+SN  - 21903018 (ISSN); 978-303210946-0 (ISBN)
+LA  - English
+J2  - Smart Innov. Syst. Technol.
+M3  - Conference paper
+DB  - Scopus
+N1  - EID: 2-s2.0-105027323985
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 0
+N1  - Correspondence Address: M. Tupia; Pontificia Universidad Católica del Perú, Lima, Av. Universitaria 1801, San Miguel, Peru
+N1  - Conference name: Multidisciplinary International Conference of Research Applied to Defense and Security, MICRADS 2025
+N1  - Conference date: 24 July 2025 through 26 July 2025
+N1  - Conference code: 345369
+ER  -
+
+TY  - JOUR
+AU  - Wang, S.
+AU  - Asif, M.
+AU  - Shahzad, M.F.
+AU  - Ashfaq, M.
+TI  - Data privacy and cybersecurity challenges in the digital transformation of the banking sector
+PY  - 2024
+T2  - Computers and Security
+VL  - 147
+C7  - 104051
+DO  - 10.1016/j.cose.2024.104051
+UR  - https://www.scopus.com/pages/publications/85202298087?origin=resultslist
+AD  - Zhejiang Wanli University CEEC Research Center, Zhejiang Wanli University CEEC Economic and Trade Research Center, School of Business, Zhejiang Wanli University, Ningbo 315100, Zhejiang, China
+AD  - UE Business School, University of Education, Lahore, Pakistan
+AD  - College of Economics and Management, Beijing University of Technology, Beijing, 100124, China
+AD  - Berlin International University of Applied Sciences, Germany
+AB  - In the digital transformation of the banking sector, incorporating advanced technologies such as cloud computing, big data analytics, artificial intelligence, and blockchain has revolutionized financial services. However, this rapid digitalization brings significant data privacy and cybersecurity challenges. This study investigates the challenges banks have maintaining data privacy and cybersecurity while implementing new technologies, how they perceive these challenges, and what steps they take to reduce the risks involved. This qualitative study uses thematic analysis to examine interviews conducted with IT specialists in the banking sector. NVivo 14 software is employed to identify key themes and patterns related to the challenges, perceptions, and strategies regarding data privacy and cybersecurity in technology adoption. The findings reveal that the primary challenges faced by banks include integrating legacy systems, evolving compliance management, managing vendor risks, maintaining customer confidence, and mitigating emerging risks. Banks perceive robust data privacy and cybersecurity as critical for competitive advantage, regulatory compliance, and customer trust. Strategies include robust access controls, continuous threat monitoring, employee training, regulatory compliance with governance frameworks, and data encryption. This study provides original insights into the specific challenges and strategies related to data privacy and cybersecurity faced by banks. It contributes to the existing literature by highlighting the unique context of the banking sector and employing qualitative analysis to uncover nuanced perceptions and practices of IT specialists. © 2024
+KW  - Banking industry
+KW  - Cybersecurity
+KW  - Data privacy
+KW  - Qualitative analysis
+KW  - Technology adoption
+KW  - Decentralized finance
+KW  - Differential privacy
+KW  - Advanced technology
+KW  - Banking industry
+KW  - Banking sectors
+KW  - Block-chain
+KW  - Cloud-computing
+KW  - Cyber security
+KW  - Data analytics
+KW  - Digital transformation
+KW  - Qualitative analysis
+KW  - Technology adoption
+KW  - Cybersecurity
+PB  - Elsevier Ltd
+SN  - 01674048 (ISSN)
+LA  - English
+J2  - Comput Secur
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85202298087
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 127
+N1  - Correspondence Address: M. Asif; Zhejiang Wanli University CEEC Research Center, Zhejiang Wanli University CEEC Economic and Trade Research Center, School of Business, Zhejiang Wanli University, Ningbo 315100, Zhejiang, China
+N1  - CODEN: CPSED
+ER  -
+
+TY  - JOUR
+AU  - Księżopolski, B.
+TI  - CSIRT-Sim: An LLM-augmented crisis-decision simulator for cybersecurity incident response in regulated organizations
+PY  - 2026
+T2  - SoftwareX
+VL  - 35
+C7  - 102929
+DO  - 10.1016/j.softx.2026.102929
+UR  - https://www.scopus.com/pages/publications/105046921785?origin=resultslist
+AD  - Kozminski University, Jagiellońska 57/59, Warsaw, 03-301, Poland
+AB  - A cyber incident puts an organization’s management, security, and legal functions under joint time pressure, yet openly available training software exercises almost exclusively the technical layer. CSIRT-Sim closes this gap. It is an open-source simulator in which a small interdisciplinary team—Board, CISO, and Legal—jointly steers an organization through a time-compressed cyber crisis in which technical containment, business decisions, and statutory notification duties interact. Scenarios are declarative JSON interpreted by a deterministic engine, so exercises are versioned and repeatable; an auditable weighted-KPI scorer grades every session, while a large language model evaluates free-text actions, advises in-exercise, and writes the debrief. The bilingual scenario library spans banking and healthcare, including an AI-supply-chain incident family. CSIRT-Sim has been used in instructor-led cohorts and is openly available on GitHub. Copyright © 2026. Published by Elsevier B.V.
+KW  - Cyber-crisis simulation
+KW  - Cybersecurity education
+KW  - EU regulatory compliance
+KW  - Incident response training
+KW  - Large language models
+KW  - Tabletop exercise
+KW  - Cybersecurity
+KW  - Information systems
+KW  - Network security
+KW  - Open source software
+KW  - Open systems
+KW  - Crisis simulations
+KW  - Cybe-crisis simulation
+KW  - Cyber security
+KW  - Cyber-security educations
+KW  - EU regulatory compliance
+KW  - Incident response
+KW  - Incident response training
+KW  - Language model
+KW  - Large language model
+KW  - Tabletop exercise
+KW  - Regulatory compliance
+PB  - Elsevier B.V.
+SN  - 23527110 (ISSN)
+LA  - English
+J2  - SoftwareX
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-105046921785
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 0
+N1  - Correspondence Address: B. Księżopolski; Kozminski University, Warsaw, Jagiellońska 57/59, 03-301, Poland
+ER  -
+
+TY  - CONF
+AU  - Espín, F.V.
+TI  - Guidelines and Their Challenges in Implementing CSIRT in Ecuador
+PY  - 2021
+T2  - Advances in Intelligent Systems and Computing
+VL  - 1302
+SP  - 239
+EP  - 251
+DO  - 10.1007/978-3-030-63665-4_19
+UR  - https://www.scopus.com/pages/publications/85098246813?origin=resultslist
+AD  - Universidad UTE, Quito, Ecuador
+AB  - Increasing in cyber threats in Ecuador and worldwide, motivates to search cybersecurity mechanisms that support the cybersecurity incident response promptly, on time, so that operations of the organization are not affected. One primary strategy is to establish Cybersecurity Incident Response Teams (CSIRTs) to face cybersecurity attacks; organizations like ENISA and NIST have developed a set of steps necessary to establish a CSIRT. However, in Ecuador there are few CSIRT found in academic, financial, military, or government fields and many of them have a few years of building. The purpose of this study is to develop an analysis of the management and barriers that have been present in the implementation of CSIRTS in Ecuador and to identify possible actions to face these barriers and improve the cybersecurity incident response in the Country. Defining a guideline to avoid nonconformities when implementing a CSIRT and in this way, national security can be improved. © 2021, The Author(s), under exclusive license to Springer Nature Switzerland AG.
+KW  - Computer security
+KW  - CSIRT
+KW  - Incident handling
+KW  - Security models
+KW  - National security
+KW  - Cyber security
+KW  - Cyber threats
+KW  - Ecuador
+KW  - Incident response
+KW  - Security of data
+A2  - Lee L.
+A2  - U L.H.
+A2  - Wang F.L.
+A2  - Cheung S.K.
+A2  - Au O.
+A2  - Li K.C.
+PB  - Springer Science and Business Media Deutschland GmbH
+SN  - 21945357 (ISSN); 978-303063664-7 (ISBN)
+LA  - English
+J2  - Adv. Intell. Sys. Comput.
+M3  - Conference paper
+DB  - Scopus
+N1  - EID: 2-s2.0-85098246813
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 2
+N1  - Correspondence Address: F.V. Espín; Universidad UTE, Quito, Ecuador
+N1  - Conference name: 2nd International Conference on Advances in Emerging Trends and Technologies, ICAETT 2020
+N1  - Conference date: 26 October 2020 through 30 October 2020
+N1  - Conference code: 253349
+ER  -
+

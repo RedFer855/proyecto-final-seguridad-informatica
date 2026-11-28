@@ -1,0 +1,193 @@
+TY  - JOUR
+AU  - Hillman, D.
+AU  - Harel, Y.
+AU  - Toch, E.
+TI  - Evaluating organizational phishing awareness training on an enterprise scale
+PY  - 2023
+T2  - Computers and Security
+VL  - 132
+C7  - 103364
+DO  - 10.1016/j.cose.2023.103364
+UR  - https://www.scopus.com/pages/publications/85164224854?origin=resultslist
+AD  - Department of Industrial Engineering, Tel Aviv University, Tel Aviv, Israel
+AD  - Blavatnik Interdisciplinary Cyber Research Center (ICRC), Tel Aviv University, Tel Aviv, Israel
+AB  - Employees are often the victims of phishing attacks, posing a threat to both themselves and their organizations. In response, organizations are dedicating resources, time, and employee effort to train staff to identify simulated phishing attacks. However, the real-world effectiveness of these training efforts in large enterprises remains largely unexplored. To address this, we carried out a controlled experiment in an Israeli financial institution with approximately 5,000 employees. The experiment included three simulated phishing emails, and we examined how different factors influence the phishing Click-Through Rate (CTR). Our findings suggest that employees are more likely to engage with phishing simulation emails that use personalized phrasing. We also found that phishing CTR varies between business units, and that the timing of training before the simulated email did not significantly affect phishing CTR. Furthermore, it became clear that training prior to phishing simulations and adopting a data-driven approach that includes process, variable and measure analysis, can enhance organizational awareness of phishing. Although advanced technologies can mitigate some phishing attacks, our research indicates that employee awareness and proactive behavior will continue to play a critical role in the foreseeable future. The paper concludes by providing guidelines to information security officers on establishing effective organizational awareness to prevent phishing attacks. © 2023
+KW  - Awareness
+KW  - Organizational cyber security
+KW  - Phishing
+KW  - Phishing wave
+KW  - Social engineering
+KW  - Training
+KW  - Computer crime
+KW  - Cybersecurity
+KW  - Electronic mail
+KW  - Awareness
+KW  - Clickthrough rates (CTR)
+KW  - Cyber security
+KW  - Organisational
+KW  - Organizational cybe security
+KW  - Phishing
+KW  - Phishing attacks
+KW  - Phishing wave
+KW  - Social engineering
+KW  - Personnel training
+PB  - Elsevier Ltd
+SN  - 01674048 (ISSN)
+LA  - English
+J2  - Comput Secur
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85164224854
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 60
+N1  - Funding details: Blavatnik Interdisciplinary Cyber Research Center; ICRC; Israel Ministry of Science; Defense Advanced Research Projects Agency, DARPA; Israel Science Foundation, ISF; Tel Aviv University, ТАУ, (144); Horizon 2020
+N1  - Funding text 1: Eran Toch: Eran Toch is an Associate Professor at the Department of Industrial Engineering at Tel-Aviv University. He is also the co-director of the IWiT (Interacting with Technology Lab). Eran's research group works on usable privacy and security, large-scale analysis of interactive behavior, and mobile computing. The research group is currently running several projects funded by agencies such as the Israeli Science Foundation (ISF), DARPA, European Union Horizon 2020 Program, and the Israel Ministry of Science.
+N1  - Funding text 2: This work was supported by the Blavatnik Interdisciplinary Cyber Research Center (ICRC) at Tel Aviv University , grant number 144 . We would also like to thank the financial organization’s information security officers for their dedicated collaboration. 
+N1  - Correspondence Address: D. Hillman; Department of Industrial Engineering, Tel Aviv University, Tel Aviv, Israel
+N1  - CODEN: CPSED
+ER  -
+
+TY  - JOUR
+AU  - Bahaghighat, M.
+AU  - Ghasemi, M.
+AU  - Ozen, F.
+TI  - A high-accuracy phishing website detection method based on machine learning
+PY  - 2023
+T2  - Journal of Information Security and Applications
+VL  - 77
+C7  - 103553
+DO  - 10.1016/j.jisa.2023.103553
+UR  - https://www.scopus.com/pages/publications/85168805753?origin=resultslist
+AD  - Computer Engineering Department, Imam Khomeini International University, Qazvin, Iran
+AD  - Halic University, Turkey
+AB  - The rapid development of e-commerce, e-banking, and social networks has made phishing attack detection one of the most critical technologies in all cyber security systems. To improve the efficiency of anti-phishing techniques, we present an improved predictive model based on machine learning. The proposed method uses six different algorithms; Logistic Regression, K-Nearest Neighbors, Naive Bayes, Random Forest, Support Vector Machine, and Extreme Gradient Boosting (XGBoost). The experiments are based on a public dataset of 58,000 legitimate websites and 30,647 phishing ones, including 112 attributes for each sample. Our evaluations in the feature selection process show that after balancing the dataset and dropping constant features, a noticeable improvement can be achieved. We conducted our evaluation found on eight major unique scenarios. The experimental results of our phishing websites detection (PWD) method indicate remarkable performances in which each algorithm reached an accuracy of more than 93%, and the XGBoost classifier outperforms others with 99.2% overall accuracy, 99.1% precision, 99.4% recall, and 99.1% specificity. In addition, the study achieved optimal run-time of about 1500 ms for the XGBoost algorithm without dimension reduction while using Principal Component Analysis (PCA) reduces it down to just 869 ms. As a result, the proposed approach would be practical in both offline and real-time applications. © 2023
+KW  - Classification
+KW  - Cyber security
+KW  - Machine learning
+KW  - Phishing website detection
+KW  - XGBoost
+KW  - Adaptive boosting
+KW  - Balancing
+KW  - Computer crime
+KW  - Cybersecurity
+KW  - Electronic commerce
+KW  - Principal component analysis
+KW  - Support vector machines
+KW  - Websites
+KW  - Cyber security
+KW  - Detection methods
+KW  - E- commerces
+KW  - E-banking
+KW  - High-accuracy
+KW  - Machine-learning
+KW  - On-machines
+KW  - Phishing website detection
+KW  - Phishing websites
+KW  - Xgboost
+KW  - Nearest neighbor search
+PB  - Elsevier Ltd
+SN  - 22142134 (ISSN)
+LA  - English
+J2  - J. Inf. Secur. Appl.
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85168805753
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 77
+N1  - Correspondence Address: M. Bahaghighat; Computer Engineering Department, Imam Khomeini International University, Qazvin, Iran
+ER  -
+
+TY  - JOUR
+AU  - Daengsi, T.
+AU  - Pornpongtechavanich, P.
+AU  - Wuttidittachotti, P.
+TI  - Cybersecurity Awareness Enhancement: A Study of the Effects of Age and Gender of Thai Employees Associated with Phishing Attacks
+PY  - 2022
+T2  - Education and Information Technologies
+VL  - 27
+IS  - 4
+SP  - 4729
+EP  - 4752
+DO  - 10.1007/s10639-021-10806-7
+UR  - https://www.scopus.com/pages/publications/85119060407?origin=resultslist
+AD  - Department of Sustainable Industrial Management Engineering, Faculty of Engineering, Rajamangala University of Technology Phra Nakhon (North Bangkok Center), Bangkok, Thailand
+AD  - Department of Information Technology, Faculty of Industry and Technology, Rajamangala University of Technology Rattanakosin (Wang Klai Kangwon Campus), Hua Hin, Prachuap Khiri Khan, Thailand
+AD  - Department of Data Communication and Networking, Faculty of Information Technology and Digital Innovation, King Mongkut’s University of Technology North Bangkok, Bangkok, Thailand
+AB  - Cybersecurity is crucial at present because cyber threats (e.g., phishing) have become a very common occurrence in everyday life. A literature review showed that there are no studies based on cybersecurity awareness which involved a large number of Thai users. Thus, this research focused on the cybersecurity awareness of approximately 20,000 nationwide employees in a large financial institution in Thailand. The study consisted of three phases, a first phishing attack, knowledge transfer through a mixed-approach and a second phishing attack with different content. After data validation and analysis of the results, it was found that the level of cybersecurity awareness of employees improved significantly. The number of employees who opened the phishing email decreased by 71.5%. Therefore, this approach could be applied to cybersecurity enhancement in other organizations and other sectors/industries. Also, it was found that gender played a significant role in cybersecurity awareness within the Thai cybersecurity ecosystem since Thai female employees were found to have a higher level of cybersecurity awareness than male employees. Furthermore, it was found that the different generations of Thai employees (Generations Y and X and Baby Boomers) did not affect cybersecurity awareness. © 2021, The Author(s), under exclusive licence to Springer Science+Business Media, LLC, part of Springer Nature.
+KW  - Age
+KW  - Cybersecurity
+KW  - Cybersecurity Awareness
+KW  - Gender
+KW  - Knowledge Transfer
+KW  - Phishing
+PB  - Springer
+SN  - 13602357 (ISSN)
+LA  - English
+J2  - Educ. Inf. Technol.
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85119060407
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 75
+N1  - Funding details: Rajamangala University of Technology Rattanakosin; King Mongkut's University of Technology North Bangkok, KMUTNB; Rajamangala University of Technology Phra Nakhon, RMUTP
+N1  - Funding text 1: We are grateful to Rajamangala University of Technology Phra Nakhon, Rajamangala University of Technology Rattanakosin (Wang Klai Kangwon Campus) and King Mongkut's University of Technology North Bangkok for supporting this research. Not least of all, thanks to all participants and the​ source of​ the​ data​ set.
+N1  - Correspondence Address: P. Wuttidittachotti; Department of Data Communication and Networking, Faculty of Information Technology and Digital Innovation, King Mongkut’s University of Technology North Bangkok, Bangkok, Thailand
+ER  -
+
+TY  - JOUR
+AU  - Nicholls, J.
+AU  - Kuppa, A.
+AU  - Le-Khac, N.-A.
+TI  - Financial cybercrime: A comprehensive survey of deep learning approaches to tackle the evolving financial crime landscape
+PY  - 2021
+T2  - IEEE Access
+VL  - 9
+SP  - 163965
+EP  - 163986
+DO  - 10.1109/ACCESS.2021.3134076
+UR  - https://www.scopus.com/pages/publications/85121354049?origin=resultslist
+AD  - School of Computer Science, University College Dublin, Dublin 4, D04 V1W8, Ireland
+AB  - Machine Learning and Deep Learning methods are widely adopted across financial domains to support trading activities, mobile banking, payments, and making customer credit decisions. These methods also play a vital role in combating financial crime, fraud, and cyberattacks. Financial crime is increasingly being committed over cyberspace, and cybercriminals are using a combination of hacking and social engineering techniques which are bypassing current financial and corporate institution security. With this comes a new umbrella term to capture the evolving landscape which is financial cybercrime. It is a combination of financial crime, hacking, and social engineering committed over cyberspace for the sole purpose of illegal economic gain. Identifying financial cybercrime-related activities is a hard problem, for example, a highly restrictive algorithm may block all suspicious activity obstructing genuine customer business. Navigating and identifying legitimate illicit transactions is not the only issue faced by financial institutions, there is a growing demand of transparency, fairness, and privacy from customers and regulators, which imposes unique constraints on the application of artificial intelligence methods to detect fraud-related activities. Traditionally, rule based systems and shallow anomaly detection methods have been applied to detect financial crime and fraud, but recent developments have seen graph based techniques and neural network models being used to tackle financial cybercrime. There is still a lack of a holistic understanding of the financial cybercrime ecosystem, relevant methods, and their drawbacks and new emerging open problems in this domain in spite of their popularity. In this survey, we aim to bridge the gap by studying the financial cybercrime ecosystem based on four axes: (a) different fraud methods adopted by criminals; (b) relevant systems, algorithms, drawbacks, constraints, and metrics used to combat each fraud type; (c) the relevant personas and stakeholders involved; (d) open and emerging problems in the financial cybercrime domain. © 2021 Institute of Electrical and Electronics Engineers Inc.. All rights reserved.
+KW  - Anomaly detection
+KW  - Artificial intelligence
+KW  - Cryptocurrency analysis
+KW  - Cybersecurity
+KW  - Deep learning
+KW  - Financial crime
+KW  - Hacking
+KW  - SIM-swap analysis
+KW  - Social engineering
+KW  - Computer crime
+KW  - Convolution
+KW  - Crime
+KW  - Cybersecurity
+KW  - Deep learning
+KW  - Economics
+KW  - Ecosystems
+KW  - Finance
+KW  - Graph neural networks
+KW  - Online systems
+KW  - Personal computing
+KW  - Sales
+KW  - Anomaly detection
+KW  - Cyber security
+KW  - Cyber-crimes
+KW  - Cyberspaces
+KW  - Deep learning
+KW  - Financial crime
+KW  - Graph neural networks
+KW  - Social engineering
+KW  - Surveys
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 21693536 (ISSN)
+LA  - English
+J2  - IEEE Access
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85121354049
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 164
+N1  - Funding details: , (18/CRT/6183)
+N1  - Correspondence Address: J. Nicholls; School of Computer Science, University College Dublin, Dublin 4, D04 V1W8, Ireland; A. Kuppa; School of Computer Science, University College Dublin, Dublin 4, D04 V1W8, Ireland; N.-A. Le-Khac; School of Computer Science, University College Dublin, Dublin 4, D04 V1W8, Ireland
+ER  -
+

@@ -1,0 +1,99 @@
+TY  - CONF
+AU  - Madje, U.P.
+AU  - Pande, M.B.
+TI  - Use of Quantum Cryptography Environment For Authentication In Online Banking Transactions Security
+PY  - 2021
+T2  - 2021 IEEE 2nd International Conference on Technology, Engineering, Management for Societal Impact using Marketing, Entrepreneurship and Talent, TEMSMET 2021
+DO  - 10.1109/TEMSMET53515.2021.9768680
+UR  - https://www.scopus.com/pages/publications/85130621362?origin=resultslist
+AD  - Symbiosis International (Deemed University), Faculty of Computer Studies, Pune, India
+AD  - A Constituent of Symbiosis International University, Symbiosis Centre for Information Technology (SCIT), Pune, India
+AB  - With online transactions and processing, a large amount of data is generated in today's internet world, and securing this information is a challenge. It considers security and privacy as the degree of resistance to information and different transaction details from threats and vulnerabilities. The primary concern in online banking is user authentication, information confidentiality, and the channel/media through which the information is shared. Towards this purpose, the paper majorly focuses on the security techniques under classical and quantum cryptography used in online banking to address the issues and different attacks during service utilization. Paper presents a model used to authenticate a client through quantum-safe channel technique in conjunction with one-time pad (OTP) concept to increase security and avoid reply attacks. The idea of introducing quantum cryptography aims to analyze the performance for the operational feasibility of the proposed solution. Combining quantum computing and classical algorithms can boost fraud detection performance and processing speed in financial transactions. Hence, the proposed scheme considers implementing a hybrid technique and QKD for secure online banking in a quantum cryptography environment.  © 2021 IEEE.
+KW  - Authentication
+KW  - Classical Cryptography
+KW  - Online banking
+KW  - QKD
+KW  - Quantum cryptography
+KW  - Security
+KW  - Authentication
+KW  - Quantum computers
+KW  - Banking IS
+KW  - Classical cryptography
+KW  - Large amounts of data
+KW  - On-line banking
+KW  - Online processing
+KW  - Online transaction
+KW  - QKD
+KW  - Security
+KW  - Security and privacy
+KW  - Threats and vulnerabilities
+KW  - Quantum cryptography
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 978-166542778-4 (ISBN)
+LA  - English
+J2  - IEEE Int. Conf. Technol., Eng., Manag. Soc. Impact using Mark., Entrep. Talent, TEMSMET
+M3  - Conference paper
+DB  - Scopus
+N1  - EID: 2-s2.0-85130621362
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 10
+N1  - Conference name: 2nd IEEE International Conference on Technology, Engineering, Management for Societal Impact using Marketing, Entrepreneurship and Talent, TEMSMET 2021
+N1  - Conference date: 2 December 2021 through 3 December 2021
+N1  - Conference code: 179202
+ER  -
+
+TY  - CONF
+AU  - Awotunde, J.B.
+AU  - Brahma, B.
+AU  - Adeniyi, A.E.
+AU  - Lauretta Nkonyeasua, E.
+AU  - Imoize, A.L.
+AU  - Mejdoub, Y.
+TI  - An Enhanced Hybrid Cryptography Model for Online Banking Authentication and Security
+PY  - 2024
+T2  - Lecture Notes in Networks and Systems
+VL  - 1123 LNNS
+SP  - 287
+EP  - 293
+DO  - 10.1007/978-3-031-70411-6_44
+UR  - https://www.scopus.com/pages/publications/85207652865?origin=resultslist
+AD  - Department of Computer Science, Faculty of Information and Communication Sciences, University of Ilorin, Ilorin, 240003, Nigeria
+AD  - McKesson Corporation, 32559 Lake Bridgeport Street, Fremont, 94555, CA, United States
+AD  - Department of Computer Science, Bowen University, Iwo, Nigeria
+AD  - Department of Electrical and Electronics Engineering, Faculty of Engineering, University of Lagos, Akoka, Lagos, 100213, Nigeria
+AD  - RITM Laboratory, Higher School of Technology ESTC, Hassan II University, Casablanca, Morocco
+AB  - In the digital age, protecting the security and privacy of sensitive data has become of the utmost importance, particularly while conducting online financial transactions. This paper intends to build an advanced hybrid cryptography model, combining the strengths of the Rivest-Shamir-Adleman (RSA) and Advanced Encryption Standard (AES) algorithms, to improve the authentication and security procedures of online banking systems. To provide a strong and effective encryption framework, the suggested model makes use of RSA’s asymmetric key advantages and AES’s symmetric key capabilities. Because AES is quick and efficient at encrypting large amounts of data, it is used to optimize performance while encrypting the actual data being transmitted. Meanwhile, RSA is used to solve the problem of key distribution, secure the exchange of symmetric keys, and enable secure communication. The goal of the paper is to create an extensive system that incorporates this improved hybrid cryptography model into the online banking authentication procedure. User authentication, transaction verification, and data secrecy are the system’s three main building blocks. To ensure the viability and feasibility of the suggested paradigm in real-world online banking scenarios, implementation difficulties such as key management, algorithm integration, and performance optimization are addressed. This research advances cryptographic methods of contemporary banking security by utilizing the advantages of AES and RSA in a hybrid approach. © The Author(s), under exclusive license to Springer Nature Switzerland AG 2024.
+KW  - Classification algorithm
+KW  - Heart disease
+KW  - Machine learning
+KW  - Performance evaluation
+KW  - Predictive model
+KW  - Authentication
+KW  - Advanced Encryption Standard
+KW  - Classification algorithm
+KW  - Digital age
+KW  - Heart disease
+KW  - Machine-learning
+KW  - On-line banking
+KW  - Performances evaluation
+KW  - Predictive models
+KW  - Rivest-shamir-adleman
+KW  - Symmetric keys
+KW  - Adversarial machine learning
+A2  - Mejdoub Y.
+A2  - Elamri A.
+PB  - Springer Science and Business Media Deutschland GmbH
+SN  - 23673370 (ISSN); 978-303170410-9 (ISBN)
+LA  - English
+J2  - Lect. Notes Networks Syst.
+M3  - Conference paper
+DB  - Scopus
+N1  - EID: 2-s2.0-85207652865
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 3
+N1  - Correspondence Address: J.B. Awotunde; Department of Computer Science, Faculty of Information and Communication Sciences, University of Ilorin, Ilorin, 240003, Nigeria
+N1  - Conference name: 2nd International Conference on Connected Objects and Artificial Intelligence, COCIA 2024
+N1  - Conference date: 8 May 2024 through 10 May 2024
+N1  - Conference code: 321349
+ER  -
+

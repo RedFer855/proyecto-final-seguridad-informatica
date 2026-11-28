@@ -1,0 +1,188 @@
+TY  - JOUR
+AU  - Chaudhry, U.B.
+AU  - Hydros, A.K.M.
+TI  - Zero-trust-based security model against data breaches in the banking sector: A blockchain consensus algorithm
+PY  - 2023
+T2  - IET Blockchain
+VL  - 3
+IS  - 2
+SP  - 98
+EP  - 115
+DO  - 10.1049/blc2.12028
+UR  - https://www.scopus.com/pages/publications/85184851112?origin=resultslist
+AD  - School of Electronic Engineering and Computer Science, Queen Mary University of London, London, United Kingdom
+AD  - School of Computing, Engineering and Information Sciences, Northumbria University, London, United Kingdom
+AB  - Cyber security in the banking sector is of high importance nowadays. The rate of cyberattacks is spiking every year, and the implementation of strong cybersecurity models is required to ensure the confidentiality and integrity of data. Since protecting a bank requires a wide range of security practices, this paper focuses on protecting the bank resources from malicious actors and securing the transactions using a blockchain consensus mechanism that uses a zero-trust security approach among the participants in the transaction. In addition to the framework, an algorithm for blockchain-based online transactions was designed to make use of practical implementation in the future. The ideas formulated during the research and literature review were integrated to design the framework and the algorithm. The proposed framework ensures that the security of the banking sector can be enhanced by adopting the zero-trust concept and blockchain technology. The consensus algorithms used for the transaction make it immutable and decentralized. Zero-trust principles adopted in the model ensure the confidentiality and integrity of the banking system. © 2023 The Authors. IET Blockchain published by John Wiley & Sons Ltd on behalf of The Institution of Engineering and Technology.
+KW  - blockchain applications and digital technology
+KW  - blockchain platforms
+KW  - blockchain standards
+KW  - blockchains
+KW  - ciphers
+KW  - cyber security
+KW  - models and analysis
+KW  - private blockchains
+KW  - public blockchains
+KW  - Blockchain
+KW  - Application technologies
+KW  - Block-chain
+KW  - Blockchain application and digital technology
+KW  - Blockchain platform
+KW  - Blockchain standard
+KW  - Cipher
+KW  - Cyber security
+KW  - Digital technologies
+KW  - Modelling and analysis
+KW  - Private blockchain
+KW  - Public blockchain
+KW  - Cybersecurity
+PB  - Institution of Engineering and Technology
+SN  - 26341573 (ISSN)
+LA  - English
+J2  - IET. Blockchain.
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85184851112
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 40
+N1  - Correspondence Address: U.B. Chaudhry; School of Electronic Engineering and Computer Science, Queen Mary University of London, London, Mile end road, E1 4NS, United Kingdom
+ER  -
+
+TY  - JOUR
+AU  - Karim, N.A.
+AU  - Khashan, O.A.
+AU  - Kanaker, H.
+AU  - Abdulraheem, W.K.
+AU  - Alshinwan, M.
+AU  - Al-Banna, A.-K.
+TI  - Online Banking User Authentication Methods: A Systematic Literature Review
+PY  - 2024
+T2  - IEEE Access
+VL  - 12
+SP  - 741
+EP  - 757
+DO  - 10.1109/ACCESS.2023.3346045
+UR  - https://www.scopus.com/pages/publications/85181570941?origin=resultslist
+AD  - Al-Balqa Applied University, Faculty of Artificial Intelligence, Department of Intelligent Systems, Al-Salt, 19117, Jordan
+AD  - Rabdan Academy, Research and Innovation Centers, Abu Dhabi, United Arab Emirates
+AD  - Isra University, Department of Cyber Security, Amman, 11622, Jordan
+AD  - The World Islamic Sciences and Education University, Information Systems and Networks Department, Amman, 11947, Jordan
+AD  - Applied Science Private University, Faculty of Information Technology, Amman, 11931, Jordan
+AD  - Middle East University, MEU Research Unit, Amman, 11831, Jordan
+AD  - University of Petra, AI and Data Science Department, Amman, 11196, Jordan
+AB  - Online banking has become increasingly popular in recent years, making it a target for cyberattacks. Banks have implemented various user authentication methods to protect their customers' online accounts. This paper reviews the state-of-the-art user authentication methods used in online banking and potential cyber threats. This paper starts by exploring different user authentication methods, such as knowledge-based authentication (KBA), biometrics-based authentication (BBA), possession-based authentication (PBA), and other methods. The advantages and disadvantages of each user authentication method are then discussed. Furthermore, the paper discusses the various cyber threats that can compromise user authentication for online banking systems, such as malware attacks, social engineering, phishing attacks, man-in-the-middle (MiTM) attacks, denial of service (DoS) attacks, session hijacking, weak passwords, keyloggers, SQL injection, and replay attacks. Also, the paper explores the user authentication methods used by popular banks, which can provide insights into best practices for safeguarding online banking accounts and future user authentication methods in online banking and cyber threats. It states that the increasing use of BBA, two-factor authentication (2FA), and multi-factor authentication (MFA) will help improve the security of online banking systems. However, the paper also warns that new cyber challenges will emerge, and banks need to be vigilant in protecting their customers' online banking accounts.  © 2013 IEEE.
+KW  - 2FA
+KW  - cyber challenges
+KW  - cyber threats
+KW  - MFA
+KW  - online banking
+KW  - User authentication
+KW  - Authentication
+KW  - Biometrics
+KW  - Cybersecurity
+KW  - Denial-of-service attack
+KW  - Digital libraries
+KW  - Knowledge based systems
+KW  - Malware
+KW  - 2FA
+KW  - : user authentication
+KW  - Biometric (access control)
+KW  - Cybe challenge
+KW  - Cyber threats
+KW  - Multi-factor authentication
+KW  - On-line banking
+KW  - Password
+KW  - Security
+KW  - User authentication
+KW  - Online systems
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 21693536 (ISSN)
+LA  - English
+J2  - IEEE Access
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85181570941
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 40
+N1  - Correspondence Address: N.A. Karim; Al-Balqa Applied University, Faculty of Artificial Intelligence, Department of Intelligent Systems, Al-Salt, 19117, Jordan; O.A. Khashan; Rabdan Academy, Research and Innovation Centers, Abu Dhabi, United Arab Emirates
+ER  -
+
+TY  - JOUR
+AU  - Daah, C.
+AU  - Qureshi, A.
+AU  - Awan, I.
+AU  - Konur, S.
+TI  - Enhancing Zero Trust Models in the Financial Industry through Blockchain Integration: A Proposed Framework
+PY  - 2024
+T2  - Electronics (Switzerland)
+VL  - 13
+IS  - 5
+C7  - 865
+DO  - 10.3390/electronics13050865
+UR  - https://www.scopus.com/pages/publications/85187898171?origin=resultslist
+AD  - School of Computer Science, Artificial Intelligence and Electronics, Faculty of Engineering and Digital Technologies, University of Bradford, Bradford, BD7 1DP, United Kingdom
+AB  - As financial institutions navigate an increasingly complex cyber threat landscape and regulatory ecosystem, there is a pressing need for a robust and adaptive security architecture. This paper introduces a comprehensive, Zero Trust model-based framework specifically tailored for the finance industry. It encompasses identity and access management (IAM), data protection, and device and network security and introduces trust through blockchain technology. This study provides a literature review of existing Zero Trust paradigms and contrasts them with cybersecurity solutions currently relevant to financial settings. The research adopts a mixed methods approach, combining extensive qualitative analysis through a literature review and assessment of security assumptions, threat modelling, and implementation strategies with quantitative evaluation using a prototype banking application for vulnerability scanning, security testing, and performance testing. The IAM component ensures robust authentication and authorisation processes, while device and network security measures protect against both internal and external threats. Data protection mechanisms maintain the confidentiality and integrity of sensitive information. Additionally, the blockchain-based trust component serves as an innovative layer to enhance security measures, offering both tamper-proof verification and increased integrity. Through analysis of potential threats and experimental evaluation of the Zero Trust model’s performance, the proposed framework offers financial institutions a comprehensive security architecture capable of effectively mitigating cyber threats and fostering enhanced consumer trust. © 2024 by the authors.
+KW  - blockchain
+KW  - data protection
+KW  - device and network security
+KW  - identity and access management
+KW  - Zero Trust
+PB  - Multidisciplinary Digital Publishing Institute (MDPI)
+SN  - 20799292 (ISSN)
+LA  - English
+J2  - Electronics (Switzerland)
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85187898171
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 83
+N1  - Correspondence Address: C. Daah; School of Computer Science, Artificial Intelligence and Electronics, Faculty of Engineering and Digital Technologies, University of Bradford, Bradford, BD7 1DP, United Kingdom
+ER  -
+
+TY  - JOUR
+AU  - Wang, S.
+AU  - Asif, M.
+AU  - Shahzad, M.F.
+AU  - Ashfaq, M.
+TI  - Data privacy and cybersecurity challenges in the digital transformation of the banking sector
+PY  - 2024
+T2  - Computers and Security
+VL  - 147
+C7  - 104051
+DO  - 10.1016/j.cose.2024.104051
+UR  - https://www.scopus.com/pages/publications/85202298087?origin=resultslist
+AD  - Zhejiang Wanli University CEEC Research Center, Zhejiang Wanli University CEEC Economic and Trade Research Center, School of Business, Zhejiang Wanli University, Ningbo 315100, Zhejiang, China
+AD  - UE Business School, University of Education, Lahore, Pakistan
+AD  - College of Economics and Management, Beijing University of Technology, Beijing, 100124, China
+AD  - Berlin International University of Applied Sciences, Germany
+AB  - In the digital transformation of the banking sector, incorporating advanced technologies such as cloud computing, big data analytics, artificial intelligence, and blockchain has revolutionized financial services. However, this rapid digitalization brings significant data privacy and cybersecurity challenges. This study investigates the challenges banks have maintaining data privacy and cybersecurity while implementing new technologies, how they perceive these challenges, and what steps they take to reduce the risks involved. This qualitative study uses thematic analysis to examine interviews conducted with IT specialists in the banking sector. NVivo 14 software is employed to identify key themes and patterns related to the challenges, perceptions, and strategies regarding data privacy and cybersecurity in technology adoption. The findings reveal that the primary challenges faced by banks include integrating legacy systems, evolving compliance management, managing vendor risks, maintaining customer confidence, and mitigating emerging risks. Banks perceive robust data privacy and cybersecurity as critical for competitive advantage, regulatory compliance, and customer trust. Strategies include robust access controls, continuous threat monitoring, employee training, regulatory compliance with governance frameworks, and data encryption. This study provides original insights into the specific challenges and strategies related to data privacy and cybersecurity faced by banks. It contributes to the existing literature by highlighting the unique context of the banking sector and employing qualitative analysis to uncover nuanced perceptions and practices of IT specialists. © 2024
+KW  - Banking industry
+KW  - Cybersecurity
+KW  - Data privacy
+KW  - Qualitative analysis
+KW  - Technology adoption
+KW  - Decentralized finance
+KW  - Differential privacy
+KW  - Advanced technology
+KW  - Banking industry
+KW  - Banking sectors
+KW  - Block-chain
+KW  - Cloud-computing
+KW  - Cyber security
+KW  - Data analytics
+KW  - Digital transformation
+KW  - Qualitative analysis
+KW  - Technology adoption
+KW  - Cybersecurity
+PB  - Elsevier Ltd
+SN  - 01674048 (ISSN)
+LA  - English
+J2  - Comput Secur
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85202298087
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 127
+N1  - Correspondence Address: M. Asif; Zhejiang Wanli University CEEC Research Center, Zhejiang Wanli University CEEC Economic and Trade Research Center, School of Business, Zhejiang Wanli University, Ningbo 315100, Zhejiang, China
+N1  - CODEN: CPSED
+ER  -
+

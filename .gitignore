@@ -1,0 +1,21 @@
+# --- PDF de artículos: son de las editoriales, nunca a git (ADR-001) ---
+scopus_articulos/pdf/*.pdf
+
+# --- Temporales de Office ---
+~$*
+*.tmp
+
+# --- Secretos ---
+.env
+.env.*
+!.env.example
+
+# --- Grafo local de graphify ---
+graphify-out/
+
+# --- Obsidian ---
+**/.obsidian/*
+!**/.obsidian/app.json
+
+# --- Node ---
+node_modules/

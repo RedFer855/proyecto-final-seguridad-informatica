@@ -1,0 +1,928 @@
+TY  - JOUR
+AU  - Abbasi, M.
+AU  - Cardoso, F.
+AU  - Váz, P.
+AU  - Silva, J.
+AU  - Martins, P.
+TI  - A Practical Performance Benchmark of Post-Quantum Cryptography Across Heterogeneous Computing Environments
+PY  - 2025
+T2  - Cryptography
+VL  - 9
+IS  - 2
+C7  - 32
+DO  - 10.3390/cryptography9020032
+UR  - https://www.scopus.com/pages/publications/105009312813?origin=resultslist
+AD  - Applied Research Institute, Polytechnic of Coimbra, Coimbra, 3045, Portugal
+AD  - Polytechnic Institute of Santarém, Escola Superior de Gestão e Tecnologia de Santarém, Santarém, 2001, Portugal
+AD  - Research Center in Digital Services, Polytechnic of Viseu, Viseu, 3054, Portugal
+AB  - The emergence of large-scale quantum computing presents an imminent threat to contemporary public-key cryptosystems, with quantum algorithms such as Shor’s algorithm capable of efficiently breaking RSA and elliptic curve cryptography (ECC). This vulnerability has catalyzed accelerated standardization efforts for post-quantum cryptography (PQC) by the U.S. National Institute of Standards and Technology (NIST) and global security stakeholders. While theoretical security analysis of these quantum-resistant algorithms has advanced considerably, comprehensive real-world performance benchmarks spanning diverse computing environments—from high-performance cloud infrastructure to severely resource-constrained IoT devices—remain insufficient for informed deployment planning. This paper presents the most extensive cross-platform empirical evaluation to date of NIST-selected PQC algorithms, including CRYSTALS-Kyber and NTRU for key encapsulation mechanisms (KEMs), alongside BIKE as a code-based alternative, and CRYSTALS-Dilithium and Falcon for digital signatures. Our systematic benchmarking framework measures computational latency, memory utilization, key sizes, and protocol overhead across multiple security levels (NIST Levels 1, 3, and 5) in three distinct hardware environments and various network conditions. Results demonstrate that contemporary server architectures can implement these algorithms with negligible performance impact (<5% additional latency), making immediate adoption feasible for cloud services. In contrast, resource-constrained devices experience more significant overhead, with computational demands varying by up to 12× between algorithms at equivalent security levels, highlighting the importance of algorithm selection for edge deployments. Beyond standalone algorithm performance, we analyze integration challenges within existing security protocols, revealing that naive implementation of PQC in TLS 1.3 can increase handshake size by up to 7× compared to classical approaches. To address this, we propose and evaluate three optimization strategies that reduce bandwidth requirements by 40–60% without compromising security guarantees. Our investigation further encompasses memory-constrained implementation techniques, side-channel resistance measures, and hybrid classical-quantum approaches for transitional deployments. Based on these comprehensive findings, we present a risk-based migration framework and algorithm selection guidelines tailored to specific use cases, including financial transactions, secure firmware updates, vehicle-to-infrastructure communications, and IoT fleet management. This practical roadmap enables organizations to strategically prioritize systems for quantum-resistant upgrades based on data sensitivity, resource constraints, and technical feasibility. Our results conclusively demonstrate that PQC is deployment-ready for most applications, provided that implementations are carefully optimized for the specific performance characteristics and security requirements of target environments. We also identify several remaining research challenges for the community, including further optimization for ultra-constrained devices, standardization of hybrid schemes, and hardware acceleration opportunities. © 2025 by the authors.
+KW  - BIKE
+KW  - CRYSTALS-Kyber
+KW  - energy-efficient cryptography
+KW  - heterogeneous computing environments
+KW  - lattice-based cryptography
+KW  - NIST standardization
+KW  - NTRU
+KW  - post-quantum cryptography
+KW  - PQC performance benchmarks
+KW  - quantum-resistant algorithms
+KW  - resource-constrained computing
+KW  - TLS protocol integration
+PB  - Multidisciplinary Digital Publishing Institute (MDPI)
+SN  - 2410387X (ISSN)
+LA  - English
+J2  - Cryptogr.
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-105009312813
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 86
+N1  - Correspondence Address: P. Martins; Research Center in Digital Services, Polytechnic of Viseu, Viseu, 3054, Portugal
+ER  -
+
+TY  - JOUR
+AU  - Prabakaran, D.
+AU  - Ramachandran, S.
+TI  - Multi-factor authentication for secured financial transactions in cloud environment
+PY  - 2021
+T2  - Computers, Materials and Continua
+VL  - 70
+IS  - 1
+SP  - 1781
+EP  - 1798
+DO  - 10.32604/cmc.2022.019591
+UR  - https://www.scopus.com/pages/publications/85114554056?origin=resultslist
+AD  - IFET College of Engineering, Tamilnadu, Villupuram, 605108, India
+AD  - University College of Engineering-Tindivanam, Tamilnadu, Tindivanam, 604001, India
+AB  - The rise of the digital economy and the comfort of accessing by way of user mobile devices expedite human endeavors in financial transactions over the Virtual Private Network (VPN) backbone. This prominent application of VPN evades the hurdles involved in physical money exchange. The VPN acts as a gateway for the authorized user in accessing the banking server to provide mutual authentication between the user and the server. The security in the cloud authentication server remains vulnerable to the results of threat in JP Morgan Data breach in 2014, Capital One Data Breach in 2019, and many more cloud server attacks over and over again. These attacks necessitate the demand for a strong framework for authentication to secure from any class of threat. This research paper, propose a framework with a base of Elliptical Curve Cryptography (ECC) to perform secure financial transactions through Virtual Private Network (VPN) by implementing strong Multi-Factor Authentication (MFA) using authentication credentials and biometric identity. The research results prove that the proposed model is to be an ideal scheme for real-time implementation. The security analysis reports that the proposed model exhibits high level of security with a minimal response time of 12 s on an average of 1000 users. © 2021 Tech Science Press. All rights reserved.
+KW  - Cloud computing
+KW  - Elliptical curve cryptography
+KW  - Mel frequency cepstral coefficient
+KW  - Multi-factor authentication
+KW  - Privacy protection
+KW  - Secure financial transactions
+KW  - Secured framework
+KW  - Cryptography
+KW  - Digital devices
+KW  - Finance
+KW  - Gateways (computer networks)
+KW  - Network security
+KW  - Real time control
+KW  - Virtual private networks
+KW  - Cloud authentications
+KW  - Cloud environments
+KW  - Elliptical curve cryptographies
+KW  - Financial transactions
+KW  - Multi-factor authentication
+KW  - Mutual authentication
+KW  - Real-time implementations
+KW  - Virtual private networks (VPN)
+KW  - Authentication
+PB  - Tech Science Press
+SN  - 15462218 (ISSN)
+LA  - English
+J2  - Comput. Mater. Continua
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85114554056
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 58
+N1  - Correspondence Address: D. Prabakaran; IFET College of Engineering, Villupuram, Tamilnadu, 605108, India
+ER  -
+
+TY  - JOUR
+AU  - Hillman, D.
+AU  - Harel, Y.
+AU  - Toch, E.
+TI  - Evaluating organizational phishing awareness training on an enterprise scale
+PY  - 2023
+T2  - Computers and Security
+VL  - 132
+C7  - 103364
+DO  - 10.1016/j.cose.2023.103364
+UR  - https://www.scopus.com/pages/publications/85164224854?origin=resultslist
+AD  - Department of Industrial Engineering, Tel Aviv University, Tel Aviv, Israel
+AD  - Blavatnik Interdisciplinary Cyber Research Center (ICRC), Tel Aviv University, Tel Aviv, Israel
+AB  - Employees are often the victims of phishing attacks, posing a threat to both themselves and their organizations. In response, organizations are dedicating resources, time, and employee effort to train staff to identify simulated phishing attacks. However, the real-world effectiveness of these training efforts in large enterprises remains largely unexplored. To address this, we carried out a controlled experiment in an Israeli financial institution with approximately 5,000 employees. The experiment included three simulated phishing emails, and we examined how different factors influence the phishing Click-Through Rate (CTR). Our findings suggest that employees are more likely to engage with phishing simulation emails that use personalized phrasing. We also found that phishing CTR varies between business units, and that the timing of training before the simulated email did not significantly affect phishing CTR. Furthermore, it became clear that training prior to phishing simulations and adopting a data-driven approach that includes process, variable and measure analysis, can enhance organizational awareness of phishing. Although advanced technologies can mitigate some phishing attacks, our research indicates that employee awareness and proactive behavior will continue to play a critical role in the foreseeable future. The paper concludes by providing guidelines to information security officers on establishing effective organizational awareness to prevent phishing attacks. © 2023
+KW  - Awareness
+KW  - Organizational cyber security
+KW  - Phishing
+KW  - Phishing wave
+KW  - Social engineering
+KW  - Training
+KW  - Computer crime
+KW  - Cybersecurity
+KW  - Electronic mail
+KW  - Awareness
+KW  - Clickthrough rates (CTR)
+KW  - Cyber security
+KW  - Organisational
+KW  - Organizational cybe security
+KW  - Phishing
+KW  - Phishing attacks
+KW  - Phishing wave
+KW  - Social engineering
+KW  - Personnel training
+PB  - Elsevier Ltd
+SN  - 01674048 (ISSN)
+LA  - English
+J2  - Comput Secur
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85164224854
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 60
+N1  - Funding details: Blavatnik Interdisciplinary Cyber Research Center; ICRC; Israel Ministry of Science; Defense Advanced Research Projects Agency, DARPA; Israel Science Foundation, ISF; Tel Aviv University, ТАУ, (144); Horizon 2020
+N1  - Funding text 1: Eran Toch: Eran Toch is an Associate Professor at the Department of Industrial Engineering at Tel-Aviv University. He is also the co-director of the IWiT (Interacting with Technology Lab). Eran's research group works on usable privacy and security, large-scale analysis of interactive behavior, and mobile computing. The research group is currently running several projects funded by agencies such as the Israeli Science Foundation (ISF), DARPA, European Union Horizon 2020 Program, and the Israel Ministry of Science.
+N1  - Funding text 2: This work was supported by the Blavatnik Interdisciplinary Cyber Research Center (ICRC) at Tel Aviv University , grant number 144 . We would also like to thank the financial organization’s information security officers for their dedicated collaboration. 
+N1  - Correspondence Address: D. Hillman; Department of Industrial Engineering, Tel Aviv University, Tel Aviv, Israel
+N1  - CODEN: CPSED
+ER  -
+
+TY  - JOUR
+AU  - Bahaghighat, M.
+AU  - Ghasemi, M.
+AU  - Ozen, F.
+TI  - A high-accuracy phishing website detection method based on machine learning
+PY  - 2023
+T2  - Journal of Information Security and Applications
+VL  - 77
+C7  - 103553
+DO  - 10.1016/j.jisa.2023.103553
+UR  - https://www.scopus.com/pages/publications/85168805753?origin=resultslist
+AD  - Computer Engineering Department, Imam Khomeini International University, Qazvin, Iran
+AD  - Halic University, Turkey
+AB  - The rapid development of e-commerce, e-banking, and social networks has made phishing attack detection one of the most critical technologies in all cyber security systems. To improve the efficiency of anti-phishing techniques, we present an improved predictive model based on machine learning. The proposed method uses six different algorithms; Logistic Regression, K-Nearest Neighbors, Naive Bayes, Random Forest, Support Vector Machine, and Extreme Gradient Boosting (XGBoost). The experiments are based on a public dataset of 58,000 legitimate websites and 30,647 phishing ones, including 112 attributes for each sample. Our evaluations in the feature selection process show that after balancing the dataset and dropping constant features, a noticeable improvement can be achieved. We conducted our evaluation found on eight major unique scenarios. The experimental results of our phishing websites detection (PWD) method indicate remarkable performances in which each algorithm reached an accuracy of more than 93%, and the XGBoost classifier outperforms others with 99.2% overall accuracy, 99.1% precision, 99.4% recall, and 99.1% specificity. In addition, the study achieved optimal run-time of about 1500 ms for the XGBoost algorithm without dimension reduction while using Principal Component Analysis (PCA) reduces it down to just 869 ms. As a result, the proposed approach would be practical in both offline and real-time applications. © 2023
+KW  - Classification
+KW  - Cyber security
+KW  - Machine learning
+KW  - Phishing website detection
+KW  - XGBoost
+KW  - Adaptive boosting
+KW  - Balancing
+KW  - Computer crime
+KW  - Cybersecurity
+KW  - Electronic commerce
+KW  - Principal component analysis
+KW  - Support vector machines
+KW  - Websites
+KW  - Cyber security
+KW  - Detection methods
+KW  - E- commerces
+KW  - E-banking
+KW  - High-accuracy
+KW  - Machine-learning
+KW  - On-machines
+KW  - Phishing website detection
+KW  - Phishing websites
+KW  - Xgboost
+KW  - Nearest neighbor search
+PB  - Elsevier Ltd
+SN  - 22142134 (ISSN)
+LA  - English
+J2  - J. Inf. Secur. Appl.
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85168805753
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 77
+N1  - Correspondence Address: M. Bahaghighat; Computer Engineering Department, Imam Khomeini International University, Qazvin, Iran
+ER  -
+
+TY  - JOUR
+AU  - Daengsi, T.
+AU  - Pornpongtechavanich, P.
+AU  - Wuttidittachotti, P.
+TI  - Cybersecurity Awareness Enhancement: A Study of the Effects of Age and Gender of Thai Employees Associated with Phishing Attacks
+PY  - 2022
+T2  - Education and Information Technologies
+VL  - 27
+IS  - 4
+SP  - 4729
+EP  - 4752
+DO  - 10.1007/s10639-021-10806-7
+UR  - https://www.scopus.com/pages/publications/85119060407?origin=resultslist
+AD  - Department of Sustainable Industrial Management Engineering, Faculty of Engineering, Rajamangala University of Technology Phra Nakhon (North Bangkok Center), Bangkok, Thailand
+AD  - Department of Information Technology, Faculty of Industry and Technology, Rajamangala University of Technology Rattanakosin (Wang Klai Kangwon Campus), Hua Hin, Prachuap Khiri Khan, Thailand
+AD  - Department of Data Communication and Networking, Faculty of Information Technology and Digital Innovation, King Mongkut’s University of Technology North Bangkok, Bangkok, Thailand
+AB  - Cybersecurity is crucial at present because cyber threats (e.g., phishing) have become a very common occurrence in everyday life. A literature review showed that there are no studies based on cybersecurity awareness which involved a large number of Thai users. Thus, this research focused on the cybersecurity awareness of approximately 20,000 nationwide employees in a large financial institution in Thailand. The study consisted of three phases, a first phishing attack, knowledge transfer through a mixed-approach and a second phishing attack with different content. After data validation and analysis of the results, it was found that the level of cybersecurity awareness of employees improved significantly. The number of employees who opened the phishing email decreased by 71.5%. Therefore, this approach could be applied to cybersecurity enhancement in other organizations and other sectors/industries. Also, it was found that gender played a significant role in cybersecurity awareness within the Thai cybersecurity ecosystem since Thai female employees were found to have a higher level of cybersecurity awareness than male employees. Furthermore, it was found that the different generations of Thai employees (Generations Y and X and Baby Boomers) did not affect cybersecurity awareness. © 2021, The Author(s), under exclusive licence to Springer Science+Business Media, LLC, part of Springer Nature.
+KW  - Age
+KW  - Cybersecurity
+KW  - Cybersecurity Awareness
+KW  - Gender
+KW  - Knowledge Transfer
+KW  - Phishing
+PB  - Springer
+SN  - 13602357 (ISSN)
+LA  - English
+J2  - Educ. Inf. Technol.
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85119060407
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 75
+N1  - Funding details: Rajamangala University of Technology Rattanakosin; King Mongkut's University of Technology North Bangkok, KMUTNB; Rajamangala University of Technology Phra Nakhon, RMUTP
+N1  - Funding text 1: We are grateful to Rajamangala University of Technology Phra Nakhon, Rajamangala University of Technology Rattanakosin (Wang Klai Kangwon Campus) and King Mongkut's University of Technology North Bangkok for supporting this research. Not least of all, thanks to all participants and the​ source of​ the​ data​ set.
+N1  - Correspondence Address: P. Wuttidittachotti; Department of Data Communication and Networking, Faculty of Information Technology and Digital Innovation, King Mongkut’s University of Technology North Bangkok, Bangkok, Thailand
+ER  -
+
+TY  - JOUR
+AU  - Nicholls, J.
+AU  - Kuppa, A.
+AU  - Le-Khac, N.-A.
+TI  - Financial cybercrime: A comprehensive survey of deep learning approaches to tackle the evolving financial crime landscape
+PY  - 2021
+T2  - IEEE Access
+VL  - 9
+SP  - 163965
+EP  - 163986
+DO  - 10.1109/ACCESS.2021.3134076
+UR  - https://www.scopus.com/pages/publications/85121354049?origin=resultslist
+AD  - School of Computer Science, University College Dublin, Dublin 4, D04 V1W8, Ireland
+AB  - Machine Learning and Deep Learning methods are widely adopted across financial domains to support trading activities, mobile banking, payments, and making customer credit decisions. These methods also play a vital role in combating financial crime, fraud, and cyberattacks. Financial crime is increasingly being committed over cyberspace, and cybercriminals are using a combination of hacking and social engineering techniques which are bypassing current financial and corporate institution security. With this comes a new umbrella term to capture the evolving landscape which is financial cybercrime. It is a combination of financial crime, hacking, and social engineering committed over cyberspace for the sole purpose of illegal economic gain. Identifying financial cybercrime-related activities is a hard problem, for example, a highly restrictive algorithm may block all suspicious activity obstructing genuine customer business. Navigating and identifying legitimate illicit transactions is not the only issue faced by financial institutions, there is a growing demand of transparency, fairness, and privacy from customers and regulators, which imposes unique constraints on the application of artificial intelligence methods to detect fraud-related activities. Traditionally, rule based systems and shallow anomaly detection methods have been applied to detect financial crime and fraud, but recent developments have seen graph based techniques and neural network models being used to tackle financial cybercrime. There is still a lack of a holistic understanding of the financial cybercrime ecosystem, relevant methods, and their drawbacks and new emerging open problems in this domain in spite of their popularity. In this survey, we aim to bridge the gap by studying the financial cybercrime ecosystem based on four axes: (a) different fraud methods adopted by criminals; (b) relevant systems, algorithms, drawbacks, constraints, and metrics used to combat each fraud type; (c) the relevant personas and stakeholders involved; (d) open and emerging problems in the financial cybercrime domain. © 2021 Institute of Electrical and Electronics Engineers Inc.. All rights reserved.
+KW  - Anomaly detection
+KW  - Artificial intelligence
+KW  - Cryptocurrency analysis
+KW  - Cybersecurity
+KW  - Deep learning
+KW  - Financial crime
+KW  - Hacking
+KW  - SIM-swap analysis
+KW  - Social engineering
+KW  - Computer crime
+KW  - Convolution
+KW  - Crime
+KW  - Cybersecurity
+KW  - Deep learning
+KW  - Economics
+KW  - Ecosystems
+KW  - Finance
+KW  - Graph neural networks
+KW  - Online systems
+KW  - Personal computing
+KW  - Sales
+KW  - Anomaly detection
+KW  - Cyber security
+KW  - Cyber-crimes
+KW  - Cyberspaces
+KW  - Deep learning
+KW  - Financial crime
+KW  - Graph neural networks
+KW  - Social engineering
+KW  - Surveys
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 21693536 (ISSN)
+LA  - English
+J2  - IEEE Access
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85121354049
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 164
+N1  - Funding details: , (18/CRT/6183)
+N1  - Correspondence Address: J. Nicholls; School of Computer Science, University College Dublin, Dublin 4, D04 V1W8, Ireland; A. Kuppa; School of Computer Science, University College Dublin, Dublin 4, D04 V1W8, Ireland; N.-A. Le-Khac; School of Computer Science, University College Dublin, Dublin 4, D04 V1W8, Ireland
+ER  -
+
+TY  - CONF
+AU  - Saputra, E.W.
+AU  - Suroso, M.F.H.
+AU  - Suroso, J.S.
+TI  - A Real-Time Cybersecurity Monitoring Framework Using SIEM and Honeypot: Implementation in BUMN Bank
+PY  - 2025
+T2  - 2025 13th International Conference on Orange Technology, ICOT 2025
+DO  - 10.1109/ICOT68409.2025.11425235
+UR  - https://www.scopus.com/pages/publications/105035830344?origin=resultslist
+AD  - Pradita University, Department Information Technology, Tangerang, Indonesia
+AB  - As the digital transformation of banking services accelerates, cyber threats have become a critical risk for financial institutions such as BUMN Bank. This study aims to design and implement a real-time cybersecurity monitoring framework that integrates Security Information and Event Management (SIEM) and honeypot technologies to enhance early threat detection and response. The proposed framework employs the Wazuh SIEM platform to aggregate, correlate, and analyze logs from various critical assets, while Cowrie and Dionaea honeypots act as decoy systems that capture attacker behaviors and generate threat intelligence. Data collected from honeypots are fed into the SIEM to enrich correlation rules and improve detection accuracy. Experimental testing using simulated attacks - such as brute force, port scanning, SQL injection, and DDoS - demonstrated the framework's ability to detect threats within 2-7 seconds with high accuracy. The resulting framework provides centralized visibility, early alerts, and actionable intelligence, enabling organizations to transition from reactive to proactive cybersecurity strategies.  © 2025 IEEE.
+KW  - Banking Security
+KW  - Cybersecurity
+KW  - Honeypot
+KW  - Real-Time Monitoring
+KW  - SIEM
+KW  - Threat Detection
+KW  - Artificial intelligence
+KW  - Cybersecurity
+KW  - Denial-of-service attack
+KW  - Information management
+KW  - Network security
+KW  - Banking security
+KW  - Banking services
+KW  - Cyber security
+KW  - Digital transformation
+KW  - Honeypots
+KW  - Monitoring frameworks
+KW  - Real time monitoring
+KW  - Real- time
+KW  - Security information and event managements
+KW  - Threat detection
+KW  - Banking
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 979-833158183-1 (ISBN)
+LA  - English
+J2  - Int. Conf. Orange Technol., ICOT
+M3  - Conference paper
+DB  - Scopus
+N1  - EID: 2-s2.0-105035830344
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 0
+N1  - Correspondence Address: E.W. Saputra; Pradita University, Department Information Technology, Tangerang, Indonesia
+N1  - Conference name: 2025 13th International Conference on Orange Technology, ICOT 2025
+N1  - Conference date: 1 December 2025 through 3 December 2025
+N1  - Conference code: 221280
+ER  -
+
+TY  - CONF
+AU  - Samonte, M.J.C.
+AU  - Dorado, P.L.F.
+AU  - Dulay, J.B.M.
+AU  - Leyva, A.M.M.
+TI  - Enhancing Threat Detection in Financial Institutions with AI-Driven Security Information and Event Management Integration
+PY  - 2024
+T2  - 2024 4th International Conference on Computer Systems, ICCS 2024
+SP  - 85
+EP  - 92
+DO  - 10.1109/ICCS62594.2024.10795830
+UR  - https://www.scopus.com/pages/publications/85215796087?origin=resultslist
+AD  - School of Information Technology, Mapua University, Makati City, Philippines
+AB  - In today's technological era, the financial industry relies mainly on modern digital technologies, making it a significant target for cyber-attacks. This paper investigates the critical role of Security Information and Event Management (SIEM) systems in improving cybersecurity at financial institutions. While excellent at accumulating and analyzing security events from diverse sources, traditional SIEM solutions are limited in their ability to confront sophisticated and developing cyber threats. Thus, integrating Artificial Intelligence (AI) into SIEM systems represents a significant development as it boosts its capabilities through machine learning algorithms, realtime threat identification, and predictive analytics. Consequently, this increases threat detection accuracy, reduces false positives, and allows more proactive mitigation of possible security breaches. Hence, this study explores the impact and benefits of AI-enhanced SIEM systems in financial institutions, emphasizing their capacity to provide strong cybersecurity measures. In addition, it also provides a comprehensive analysis of the current threat landscape, traditional cybersecurity methods, and the rising role of AI in SIEM technology, shedding light on the future of cybersecurity in the financial industry.  © 2024 IEEE.
+KW  - artificial intelligence
+KW  - cybersecurity
+KW  - financial institutions
+KW  - security information and event management
+KW  - Cyber attacks
+KW  - Decentralized finance
+KW  - Phishing
+KW  - Cyber security
+KW  - Cyber-attacks
+KW  - Digital technologies
+KW  - Financial industry
+KW  - Financial institution
+KW  - Management integration
+KW  - Security events
+KW  - Security information and event management systems
+KW  - Security information and event managements
+KW  - Threat detection
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 979-835036634-1 (ISBN)
+LA  - English
+J2  - Int. Conf. Comput. Syst., ICCS
+M3  - Conference paper
+DB  - Scopus
+N1  - EID: 2-s2.0-85215796087
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 3
+N1  - Conference name: 4th International Conference on Computer Systems, ICCS 2024
+N1  - Conference date: 20 September 2024 through 22 September 2024
+N1  - Conference code: 205401
+ER  -
+
+TY  - JOUR
+AU  - Hassan, M.A.
+AU  - Shukur, Z.
+AU  - Mohd, M.
+TI  - Penetration Testing on Malaysia Popular e-Wallets and m-Banking Apps
+PY  - 2022
+T2  - International Journal of Advanced Computer Science and Applications
+VL  - 13
+IS  - 5
+SP  - 692
+EP  - 703
+DO  - 10.14569/IJACSA.2022.0130580
+UR  - https://www.scopus.com/pages/publications/85131426733?origin=resultslist
+AD  - Center for Cyber Security, Faculty of Information Technology National University Malaysia (UKM), Selangor, Bangi, 43600, Malaysia
+AB  - e-Wallets and m-banking apps became more and more popular in the developed world, approaching a point of tipping. This can be due to the global use of big and small merchants of paying equipment and the ubiquity of e-wallet and m-banking apps adoption. Many consumers are using e-wallets and m-banking apps that can be an effective cybercrime option. e-Wallets and m-banking apps allow financial transactions via smartphones that give cybercriminals a lucrative opportunity. Mobile technology has become increasingly mainstream and continually strengthening, with the focus on mobile apps protection and forensic analysis developing. In this paper, the security aspect of five popular e-wallets in Malaysia were analyzed. This paper also provides a security analysis of another five leading m-banking apps. The security analysis is based on a security principle that is recommended by Open Web Application Security (OWASP) under Mobile Security Testing Guide (MSTG) and Mobile Security Threats (MST). The static analysis has been done by using three mobile application-testing tools. This study included a variation of vulnerability scanning, code review and, most significantly, penetration testing. Each app complied with the security requirement, but their security features and characteristics, such as encryption, security protocols, and app services, are different to each other. This study was carried out using a DELL computer with Intel Core i7 CPU, 3.40 GHz CPU, 6 GB RAM. Finally, the results revealed the secure e-wallet and m-banking apps among the selected apps. © 2022. International Journal of Advanced Computer Science and Applications.All Rights Reserved
+KW  - Android
+KW  - E-wallet
+KW  - Electronic payments
+KW  - M-banking
+KW  - Security analysis
+KW  - Static analysis
+KW  - Android (operating system)
+KW  - Cryptography
+KW  - Cybersecurity
+KW  - Mobile security
+KW  - Network security
+KW  - Static analysis
+KW  - Android
+KW  - Cyber-crimes
+KW  - E-wallet
+KW  - Electronic payment
+KW  - Financial transactions
+KW  - Global use
+KW  - M-banking
+KW  - Malaysia
+KW  - Penetration testing
+KW  - Security analysis
+KW  - Security systems
+PB  - Science and Information Organization
+SN  - 2158107X (ISSN)
+LA  - English
+J2  - Intl. J. Adv.  Comput. Sci. Appl.
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85131426733
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 7
+N1  - Funding details: Malaysia Ministry of Education, Universiti Kebangsaan Malaysia, (FRGS/1/2021/ICT02/UKM/ 02/1, KKP 2020/UKM-UKM/4/3)
+N1  - Funding text 1: ACKNOWLEDGMENT This research was funded by the Malaysia Ministry of Education, Universiti Kebangsaan Malaysia, under grants, KKP 2020/UKM-UKM/4/3 and FRGS/1/2021/ICT02/UKM/ 02/1.
+ER  -
+
+TY  - CONF
+AU  - Minn, W.
+AU  - Phan, P.
+AU  - Malviya, V.K.
+AU  - Adolphi, B.
+AU  - Tun, Y.N.
+AU  - Treichl, H.B.
+AU  - Ching, A.
+AU  - Shar, L.K.
+AU  - Lo, D.
+TI  - Virtualization-based Penetration Testing Study for Detecting Accessibility Abuse Vulnerabilities in Banking Apps in East and Southeast Asia
+PY  - 2025
+T2  - Proceedings - Asia-Pacific Software Engineering Conference, APSEC
+SP  - 967
+EP  - 972
+DO  - 10.1109/APSEC66846.2025.00111
+UR  - https://www.scopus.com/pages/publications/105035171305?origin=resultslist
+AD  - Singapore Management University, Singapore
+AD  - i-Sprint Innovations Pte. Ltd, Singapore
+AD  - MIE-SPPU Institute of Higher Education, Qatar
+AD  - Promon, Germany
+AD  - Promon, Norway
+AB  - Android banking applications have revolutionized financial management by allowing users to perform various financial activities through mobile devices. However, this convenience has attracted cybercriminals who exploit security vulnerabilities to access sensitive financial data. FjordPhantom, a malware identified by our industry collaborator, uses virtualization and hooking to bypass the detection of malicious accessibility services, allowing it to conduct keylogging, screen scraping, and unauthorized data access. This malware primarily affects banking and finance apps across East and Southeast Asia region where our industry partner's clients are primarily based in. It requires users to be deceived into installing a secondary malicious component and activating a malicious accessibility service. In our study, we conducted an empirical study on the susceptibility of banking apps in the region to FjordPhantom, analyzed the effectiveness of protective measures currently implemented in those apps, and discussed ways to detect and prevent such attacks by identifying and mitigating the vulnerabilities exploited by this malware. © 2025 IEEE.
+KW  - Android apps
+KW  - Banking apps
+KW  - Industry practice
+KW  - Privacy
+KW  - Security
+KW  - Android (operating system)
+KW  - Android malware
+KW  - Banking
+KW  - Mobile applications
+KW  - Mobile security
+KW  - Network security
+KW  - Virtual reality
+KW  - Virtualization
+KW  - Android apps
+KW  - Banking app
+KW  - East Asia
+KW  - Industry practices
+KW  - Malwares
+KW  - Penetration testing
+KW  - Privacy
+KW  - Security
+KW  - Southeast Asia
+KW  - Virtualizations
+KW  - Data privacy
+A2  - Zhang T.
+A2  - Luo X.
+A2  - Keung J.
+A2  - Choi E.
+PB  - IEEE Computer Society
+SN  - 15301362 (ISSN); 979-833156653-1 (ISBN)
+LA  - English
+J2  - Proc. Asia Pac. Softw. Eng. Conf. APSEC
+M3  - Conference paper
+DB  - Scopus
+N1  - EID: 2-s2.0-105035171305
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 0
+N1  - Correspondence Address: ; ; ; 
+N1  - Conference name: 32nd Asia-Pacific Software Engineering Conference, APSEC 2025
+N1  - Conference date: 2 December 2025 through 5 December 2025
+N1  - Conference code: 221031
+ER  -
+
+TY  - CONF
+AU  - Tavara, E.
+AU  - Huamán Monzón, F.
+AU  - Tupia, M.
+TI  - Guidance for Cybersecurity and Data Privacy Risk Analysis for Compliance Assurance of Banking Entities
+PY  - 2026
+T2  - Smart Innovation, Systems and Technologies
+VL  - 462 SIST
+SP  - 110
+EP  - 122
+DO  - 10.1007/978-3-032-10947-7_10
+UR  - https://www.scopus.com/pages/publications/105027323985?origin=resultslist
+AD  - Pontificia Universidad Católica del Perú, Av. Universitaria 1801, San Miguel, Lima, Peru
+AB  - This study presents a comprehensive guide for cybersecurity and data privacy risk analysis, aimed at strengthening regulatory compliance in Peruvian banking entities. Utilizing the NIST CSF 2.0 and NIST SP 800-37 frameworks, it precisely identifies the set of regulatory obligations as well as the vulnerabilities and threats impacting the information assets of financial institutions. The proposed methodology encompasses everything from risk identification and assessment to the design of specific security controls, enabling entities to anticipate and effectively respond to the ever-changing dynamics of the digital and regulatory environments. The obtained results demonstrate that the implementation of this guide not only optimizes risk management but also serves as a strategic tool to ensure the integrity, confidentiality, and availability of information. In this regard, the study highlights the importance of adopting a proactive and systematic approach that fosters resilience and innovation within the banking sector. This work stands as a significant contribution, offering precise guidelines that encourage institutions to transform their security practices and prepare for the technological challenges of the future. © The Author(s), under exclusive license to Springer Nature Switzerland AG 2026.
+KW  - Banking Entities
+KW  - Banks
+KW  - Compliance
+KW  - Cybersecurity
+KW  - Data Privacy
+KW  - Information Security
+KW  - Risk Management
+KW  - Banking
+KW  - Cybersecurity
+KW  - Data privacy
+KW  - Information management
+KW  - Regulatory compliance
+KW  - Risk analysis
+KW  - Risk assessment
+KW  - Banking entity
+KW  - Compliance
+KW  - Compliance assurance
+KW  - Cyber security
+KW  - Financial institution
+KW  - Information assets
+KW  - Privacy risks
+KW  - Regulatory obligations
+KW  - Risk analyze
+KW  - Risks management
+KW  - Risk management
+A2  - Rocha A.
+A2  - Vaseashta A.
+A2  - Fajardo-Toro C.H.
+A2  - Riola J.M.
+PB  - Springer Science and Business Media Deutschland GmbH
+SN  - 21903018 (ISSN); 978-303210946-0 (ISBN)
+LA  - English
+J2  - Smart Innov. Syst. Technol.
+M3  - Conference paper
+DB  - Scopus
+N1  - EID: 2-s2.0-105027323985
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 0
+N1  - Correspondence Address: M. Tupia; Pontificia Universidad Católica del Perú, Lima, Av. Universitaria 1801, San Miguel, Peru
+N1  - Conference name: Multidisciplinary International Conference of Research Applied to Defense and Security, MICRADS 2025
+N1  - Conference date: 24 July 2025 through 26 July 2025
+N1  - Conference code: 345369
+ER  -
+
+TY  - JOUR
+AU  - Wang, S.
+AU  - Asif, M.
+AU  - Shahzad, M.F.
+AU  - Ashfaq, M.
+TI  - Data privacy and cybersecurity challenges in the digital transformation of the banking sector
+PY  - 2024
+T2  - Computers and Security
+VL  - 147
+C7  - 104051
+DO  - 10.1016/j.cose.2024.104051
+UR  - https://www.scopus.com/pages/publications/85202298087?origin=resultslist
+AD  - Zhejiang Wanli University CEEC Research Center, Zhejiang Wanli University CEEC Economic and Trade Research Center, School of Business, Zhejiang Wanli University, Ningbo 315100, Zhejiang, China
+AD  - UE Business School, University of Education, Lahore, Pakistan
+AD  - College of Economics and Management, Beijing University of Technology, Beijing, 100124, China
+AD  - Berlin International University of Applied Sciences, Germany
+AB  - In the digital transformation of the banking sector, incorporating advanced technologies such as cloud computing, big data analytics, artificial intelligence, and blockchain has revolutionized financial services. However, this rapid digitalization brings significant data privacy and cybersecurity challenges. This study investigates the challenges banks have maintaining data privacy and cybersecurity while implementing new technologies, how they perceive these challenges, and what steps they take to reduce the risks involved. This qualitative study uses thematic analysis to examine interviews conducted with IT specialists in the banking sector. NVivo 14 software is employed to identify key themes and patterns related to the challenges, perceptions, and strategies regarding data privacy and cybersecurity in technology adoption. The findings reveal that the primary challenges faced by banks include integrating legacy systems, evolving compliance management, managing vendor risks, maintaining customer confidence, and mitigating emerging risks. Banks perceive robust data privacy and cybersecurity as critical for competitive advantage, regulatory compliance, and customer trust. Strategies include robust access controls, continuous threat monitoring, employee training, regulatory compliance with governance frameworks, and data encryption. This study provides original insights into the specific challenges and strategies related to data privacy and cybersecurity faced by banks. It contributes to the existing literature by highlighting the unique context of the banking sector and employing qualitative analysis to uncover nuanced perceptions and practices of IT specialists. © 2024
+KW  - Banking industry
+KW  - Cybersecurity
+KW  - Data privacy
+KW  - Qualitative analysis
+KW  - Technology adoption
+KW  - Decentralized finance
+KW  - Differential privacy
+KW  - Advanced technology
+KW  - Banking industry
+KW  - Banking sectors
+KW  - Block-chain
+KW  - Cloud-computing
+KW  - Cyber security
+KW  - Data analytics
+KW  - Digital transformation
+KW  - Qualitative analysis
+KW  - Technology adoption
+KW  - Cybersecurity
+PB  - Elsevier Ltd
+SN  - 01674048 (ISSN)
+LA  - English
+J2  - Comput Secur
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85202298087
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 127
+N1  - Correspondence Address: M. Asif; Zhejiang Wanli University CEEC Research Center, Zhejiang Wanli University CEEC Economic and Trade Research Center, School of Business, Zhejiang Wanli University, Ningbo 315100, Zhejiang, China
+N1  - CODEN: CPSED
+ER  -
+
+TY  - JOUR
+AU  - Księżopolski, B.
+TI  - CSIRT-Sim: An LLM-augmented crisis-decision simulator for cybersecurity incident response in regulated organizations
+PY  - 2026
+T2  - SoftwareX
+VL  - 35
+C7  - 102929
+DO  - 10.1016/j.softx.2026.102929
+UR  - https://www.scopus.com/pages/publications/105046921785?origin=resultslist
+AD  - Kozminski University, Jagiellońska 57/59, Warsaw, 03-301, Poland
+AB  - A cyber incident puts an organization’s management, security, and legal functions under joint time pressure, yet openly available training software exercises almost exclusively the technical layer. CSIRT-Sim closes this gap. It is an open-source simulator in which a small interdisciplinary team—Board, CISO, and Legal—jointly steers an organization through a time-compressed cyber crisis in which technical containment, business decisions, and statutory notification duties interact. Scenarios are declarative JSON interpreted by a deterministic engine, so exercises are versioned and repeatable; an auditable weighted-KPI scorer grades every session, while a large language model evaluates free-text actions, advises in-exercise, and writes the debrief. The bilingual scenario library spans banking and healthcare, including an AI-supply-chain incident family. CSIRT-Sim has been used in instructor-led cohorts and is openly available on GitHub. Copyright © 2026. Published by Elsevier B.V.
+KW  - Cyber-crisis simulation
+KW  - Cybersecurity education
+KW  - EU regulatory compliance
+KW  - Incident response training
+KW  - Large language models
+KW  - Tabletop exercise
+KW  - Cybersecurity
+KW  - Information systems
+KW  - Network security
+KW  - Open source software
+KW  - Open systems
+KW  - Crisis simulations
+KW  - Cybe-crisis simulation
+KW  - Cyber security
+KW  - Cyber-security educations
+KW  - EU regulatory compliance
+KW  - Incident response
+KW  - Incident response training
+KW  - Language model
+KW  - Large language model
+KW  - Tabletop exercise
+KW  - Regulatory compliance
+PB  - Elsevier B.V.
+SN  - 23527110 (ISSN)
+LA  - English
+J2  - SoftwareX
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-105046921785
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 0
+N1  - Correspondence Address: B. Księżopolski; Kozminski University, Warsaw, Jagiellońska 57/59, 03-301, Poland
+ER  -
+
+TY  - CONF
+AU  - Espín, F.V.
+TI  - Guidelines and Their Challenges in Implementing CSIRT in Ecuador
+PY  - 2021
+T2  - Advances in Intelligent Systems and Computing
+VL  - 1302
+SP  - 239
+EP  - 251
+DO  - 10.1007/978-3-030-63665-4_19
+UR  - https://www.scopus.com/pages/publications/85098246813?origin=resultslist
+AD  - Universidad UTE, Quito, Ecuador
+AB  - Increasing in cyber threats in Ecuador and worldwide, motivates to search cybersecurity mechanisms that support the cybersecurity incident response promptly, on time, so that operations of the organization are not affected. One primary strategy is to establish Cybersecurity Incident Response Teams (CSIRTs) to face cybersecurity attacks; organizations like ENISA and NIST have developed a set of steps necessary to establish a CSIRT. However, in Ecuador there are few CSIRT found in academic, financial, military, or government fields and many of them have a few years of building. The purpose of this study is to develop an analysis of the management and barriers that have been present in the implementation of CSIRTS in Ecuador and to identify possible actions to face these barriers and improve the cybersecurity incident response in the Country. Defining a guideline to avoid nonconformities when implementing a CSIRT and in this way, national security can be improved. © 2021, The Author(s), under exclusive license to Springer Nature Switzerland AG.
+KW  - Computer security
+KW  - CSIRT
+KW  - Incident handling
+KW  - Security models
+KW  - National security
+KW  - Cyber security
+KW  - Cyber threats
+KW  - Ecuador
+KW  - Incident response
+KW  - Security of data
+A2  - Lee L.
+A2  - U L.H.
+A2  - Wang F.L.
+A2  - Cheung S.K.
+A2  - Au O.
+A2  - Li K.C.
+PB  - Springer Science and Business Media Deutschland GmbH
+SN  - 21945357 (ISSN); 978-303063664-7 (ISBN)
+LA  - English
+J2  - Adv. Intell. Sys. Comput.
+M3  - Conference paper
+DB  - Scopus
+N1  - EID: 2-s2.0-85098246813
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 2
+N1  - Correspondence Address: F.V. Espín; Universidad UTE, Quito, Ecuador
+N1  - Conference name: 2nd International Conference on Advances in Emerging Trends and Technologies, ICAETT 2020
+N1  - Conference date: 26 October 2020 through 30 October 2020
+N1  - Conference code: 253349
+ER  -
+
+TY  - CONF
+AU  - Madje, U.P.
+AU  - Pande, M.B.
+TI  - Use of Quantum Cryptography Environment For Authentication In Online Banking Transactions Security
+PY  - 2021
+T2  - 2021 IEEE 2nd International Conference on Technology, Engineering, Management for Societal Impact using Marketing, Entrepreneurship and Talent, TEMSMET 2021
+DO  - 10.1109/TEMSMET53515.2021.9768680
+UR  - https://www.scopus.com/pages/publications/85130621362?origin=resultslist
+AD  - Symbiosis International (Deemed University), Faculty of Computer Studies, Pune, India
+AD  - A Constituent of Symbiosis International University, Symbiosis Centre for Information Technology (SCIT), Pune, India
+AB  - With online transactions and processing, a large amount of data is generated in today's internet world, and securing this information is a challenge. It considers security and privacy as the degree of resistance to information and different transaction details from threats and vulnerabilities. The primary concern in online banking is user authentication, information confidentiality, and the channel/media through which the information is shared. Towards this purpose, the paper majorly focuses on the security techniques under classical and quantum cryptography used in online banking to address the issues and different attacks during service utilization. Paper presents a model used to authenticate a client through quantum-safe channel technique in conjunction with one-time pad (OTP) concept to increase security and avoid reply attacks. The idea of introducing quantum cryptography aims to analyze the performance for the operational feasibility of the proposed solution. Combining quantum computing and classical algorithms can boost fraud detection performance and processing speed in financial transactions. Hence, the proposed scheme considers implementing a hybrid technique and QKD for secure online banking in a quantum cryptography environment.  © 2021 IEEE.
+KW  - Authentication
+KW  - Classical Cryptography
+KW  - Online banking
+KW  - QKD
+KW  - Quantum cryptography
+KW  - Security
+KW  - Authentication
+KW  - Quantum computers
+KW  - Banking IS
+KW  - Classical cryptography
+KW  - Large amounts of data
+KW  - On-line banking
+KW  - Online processing
+KW  - Online transaction
+KW  - QKD
+KW  - Security
+KW  - Security and privacy
+KW  - Threats and vulnerabilities
+KW  - Quantum cryptography
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 978-166542778-4 (ISBN)
+LA  - English
+J2  - IEEE Int. Conf. Technol., Eng., Manag. Soc. Impact using Mark., Entrep. Talent, TEMSMET
+M3  - Conference paper
+DB  - Scopus
+N1  - EID: 2-s2.0-85130621362
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 10
+N1  - Conference name: 2nd IEEE International Conference on Technology, Engineering, Management for Societal Impact using Marketing, Entrepreneurship and Talent, TEMSMET 2021
+N1  - Conference date: 2 December 2021 through 3 December 2021
+N1  - Conference code: 179202
+ER  -
+
+TY  - CONF
+AU  - Awotunde, J.B.
+AU  - Brahma, B.
+AU  - Adeniyi, A.E.
+AU  - Lauretta Nkonyeasua, E.
+AU  - Imoize, A.L.
+AU  - Mejdoub, Y.
+TI  - An Enhanced Hybrid Cryptography Model for Online Banking Authentication and Security
+PY  - 2024
+T2  - Lecture Notes in Networks and Systems
+VL  - 1123 LNNS
+SP  - 287
+EP  - 293
+DO  - 10.1007/978-3-031-70411-6_44
+UR  - https://www.scopus.com/pages/publications/85207652865?origin=resultslist
+AD  - Department of Computer Science, Faculty of Information and Communication Sciences, University of Ilorin, Ilorin, 240003, Nigeria
+AD  - McKesson Corporation, 32559 Lake Bridgeport Street, Fremont, 94555, CA, United States
+AD  - Department of Computer Science, Bowen University, Iwo, Nigeria
+AD  - Department of Electrical and Electronics Engineering, Faculty of Engineering, University of Lagos, Akoka, Lagos, 100213, Nigeria
+AD  - RITM Laboratory, Higher School of Technology ESTC, Hassan II University, Casablanca, Morocco
+AB  - In the digital age, protecting the security and privacy of sensitive data has become of the utmost importance, particularly while conducting online financial transactions. This paper intends to build an advanced hybrid cryptography model, combining the strengths of the Rivest-Shamir-Adleman (RSA) and Advanced Encryption Standard (AES) algorithms, to improve the authentication and security procedures of online banking systems. To provide a strong and effective encryption framework, the suggested model makes use of RSA’s asymmetric key advantages and AES’s symmetric key capabilities. Because AES is quick and efficient at encrypting large amounts of data, it is used to optimize performance while encrypting the actual data being transmitted. Meanwhile, RSA is used to solve the problem of key distribution, secure the exchange of symmetric keys, and enable secure communication. The goal of the paper is to create an extensive system that incorporates this improved hybrid cryptography model into the online banking authentication procedure. User authentication, transaction verification, and data secrecy are the system’s three main building blocks. To ensure the viability and feasibility of the suggested paradigm in real-world online banking scenarios, implementation difficulties such as key management, algorithm integration, and performance optimization are addressed. This research advances cryptographic methods of contemporary banking security by utilizing the advantages of AES and RSA in a hybrid approach. © The Author(s), under exclusive license to Springer Nature Switzerland AG 2024.
+KW  - Classification algorithm
+KW  - Heart disease
+KW  - Machine learning
+KW  - Performance evaluation
+KW  - Predictive model
+KW  - Authentication
+KW  - Advanced Encryption Standard
+KW  - Classification algorithm
+KW  - Digital age
+KW  - Heart disease
+KW  - Machine-learning
+KW  - On-line banking
+KW  - Performances evaluation
+KW  - Predictive models
+KW  - Rivest-shamir-adleman
+KW  - Symmetric keys
+KW  - Adversarial machine learning
+A2  - Mejdoub Y.
+A2  - Elamri A.
+PB  - Springer Science and Business Media Deutschland GmbH
+SN  - 23673370 (ISSN); 978-303170410-9 (ISBN)
+LA  - English
+J2  - Lect. Notes Networks Syst.
+M3  - Conference paper
+DB  - Scopus
+N1  - EID: 2-s2.0-85207652865
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 3
+N1  - Correspondence Address: J.B. Awotunde; Department of Computer Science, Faculty of Information and Communication Sciences, University of Ilorin, Ilorin, 240003, Nigeria
+N1  - Conference name: 2nd International Conference on Connected Objects and Artificial Intelligence, COCIA 2024
+N1  - Conference date: 8 May 2024 through 10 May 2024
+N1  - Conference code: 321349
+ER  -
+
+TY  - JOUR
+AU  - Chaudhry, U.B.
+AU  - Hydros, A.K.M.
+TI  - Zero-trust-based security model against data breaches in the banking sector: A blockchain consensus algorithm
+PY  - 2023
+T2  - IET Blockchain
+VL  - 3
+IS  - 2
+SP  - 98
+EP  - 115
+DO  - 10.1049/blc2.12028
+UR  - https://www.scopus.com/pages/publications/85184851112?origin=resultslist
+AD  - School of Electronic Engineering and Computer Science, Queen Mary University of London, London, United Kingdom
+AD  - School of Computing, Engineering and Information Sciences, Northumbria University, London, United Kingdom
+AB  - Cyber security in the banking sector is of high importance nowadays. The rate of cyberattacks is spiking every year, and the implementation of strong cybersecurity models is required to ensure the confidentiality and integrity of data. Since protecting a bank requires a wide range of security practices, this paper focuses on protecting the bank resources from malicious actors and securing the transactions using a blockchain consensus mechanism that uses a zero-trust security approach among the participants in the transaction. In addition to the framework, an algorithm for blockchain-based online transactions was designed to make use of practical implementation in the future. The ideas formulated during the research and literature review were integrated to design the framework and the algorithm. The proposed framework ensures that the security of the banking sector can be enhanced by adopting the zero-trust concept and blockchain technology. The consensus algorithms used for the transaction make it immutable and decentralized. Zero-trust principles adopted in the model ensure the confidentiality and integrity of the banking system. © 2023 The Authors. IET Blockchain published by John Wiley & Sons Ltd on behalf of The Institution of Engineering and Technology.
+KW  - blockchain applications and digital technology
+KW  - blockchain platforms
+KW  - blockchain standards
+KW  - blockchains
+KW  - ciphers
+KW  - cyber security
+KW  - models and analysis
+KW  - private blockchains
+KW  - public blockchains
+KW  - Blockchain
+KW  - Application technologies
+KW  - Block-chain
+KW  - Blockchain application and digital technology
+KW  - Blockchain platform
+KW  - Blockchain standard
+KW  - Cipher
+KW  - Cyber security
+KW  - Digital technologies
+KW  - Modelling and analysis
+KW  - Private blockchain
+KW  - Public blockchain
+KW  - Cybersecurity
+PB  - Institution of Engineering and Technology
+SN  - 26341573 (ISSN)
+LA  - English
+J2  - IET. Blockchain.
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85184851112
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 40
+N1  - Correspondence Address: U.B. Chaudhry; School of Electronic Engineering and Computer Science, Queen Mary University of London, London, Mile end road, E1 4NS, United Kingdom
+ER  -
+
+TY  - JOUR
+AU  - Karim, N.A.
+AU  - Khashan, O.A.
+AU  - Kanaker, H.
+AU  - Abdulraheem, W.K.
+AU  - Alshinwan, M.
+AU  - Al-Banna, A.-K.
+TI  - Online Banking User Authentication Methods: A Systematic Literature Review
+PY  - 2024
+T2  - IEEE Access
+VL  - 12
+SP  - 741
+EP  - 757
+DO  - 10.1109/ACCESS.2023.3346045
+UR  - https://www.scopus.com/pages/publications/85181570941?origin=resultslist
+AD  - Al-Balqa Applied University, Faculty of Artificial Intelligence, Department of Intelligent Systems, Al-Salt, 19117, Jordan
+AD  - Rabdan Academy, Research and Innovation Centers, Abu Dhabi, United Arab Emirates
+AD  - Isra University, Department of Cyber Security, Amman, 11622, Jordan
+AD  - The World Islamic Sciences and Education University, Information Systems and Networks Department, Amman, 11947, Jordan
+AD  - Applied Science Private University, Faculty of Information Technology, Amman, 11931, Jordan
+AD  - Middle East University, MEU Research Unit, Amman, 11831, Jordan
+AD  - University of Petra, AI and Data Science Department, Amman, 11196, Jordan
+AB  - Online banking has become increasingly popular in recent years, making it a target for cyberattacks. Banks have implemented various user authentication methods to protect their customers' online accounts. This paper reviews the state-of-the-art user authentication methods used in online banking and potential cyber threats. This paper starts by exploring different user authentication methods, such as knowledge-based authentication (KBA), biometrics-based authentication (BBA), possession-based authentication (PBA), and other methods. The advantages and disadvantages of each user authentication method are then discussed. Furthermore, the paper discusses the various cyber threats that can compromise user authentication for online banking systems, such as malware attacks, social engineering, phishing attacks, man-in-the-middle (MiTM) attacks, denial of service (DoS) attacks, session hijacking, weak passwords, keyloggers, SQL injection, and replay attacks. Also, the paper explores the user authentication methods used by popular banks, which can provide insights into best practices for safeguarding online banking accounts and future user authentication methods in online banking and cyber threats. It states that the increasing use of BBA, two-factor authentication (2FA), and multi-factor authentication (MFA) will help improve the security of online banking systems. However, the paper also warns that new cyber challenges will emerge, and banks need to be vigilant in protecting their customers' online banking accounts.  © 2013 IEEE.
+KW  - 2FA
+KW  - cyber challenges
+KW  - cyber threats
+KW  - MFA
+KW  - online banking
+KW  - User authentication
+KW  - Authentication
+KW  - Biometrics
+KW  - Cybersecurity
+KW  - Denial-of-service attack
+KW  - Digital libraries
+KW  - Knowledge based systems
+KW  - Malware
+KW  - 2FA
+KW  - : user authentication
+KW  - Biometric (access control)
+KW  - Cybe challenge
+KW  - Cyber threats
+KW  - Multi-factor authentication
+KW  - On-line banking
+KW  - Password
+KW  - Security
+KW  - User authentication
+KW  - Online systems
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 21693536 (ISSN)
+LA  - English
+J2  - IEEE Access
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85181570941
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 40
+N1  - Correspondence Address: N.A. Karim; Al-Balqa Applied University, Faculty of Artificial Intelligence, Department of Intelligent Systems, Al-Salt, 19117, Jordan; O.A. Khashan; Rabdan Academy, Research and Innovation Centers, Abu Dhabi, United Arab Emirates
+ER  -
+
+TY  - JOUR
+AU  - Daah, C.
+AU  - Qureshi, A.
+AU  - Awan, I.
+AU  - Konur, S.
+TI  - Enhancing Zero Trust Models in the Financial Industry through Blockchain Integration: A Proposed Framework
+PY  - 2024
+T2  - Electronics (Switzerland)
+VL  - 13
+IS  - 5
+C7  - 865
+DO  - 10.3390/electronics13050865
+UR  - https://www.scopus.com/pages/publications/85187898171?origin=resultslist
+AD  - School of Computer Science, Artificial Intelligence and Electronics, Faculty of Engineering and Digital Technologies, University of Bradford, Bradford, BD7 1DP, United Kingdom
+AB  - As financial institutions navigate an increasingly complex cyber threat landscape and regulatory ecosystem, there is a pressing need for a robust and adaptive security architecture. This paper introduces a comprehensive, Zero Trust model-based framework specifically tailored for the finance industry. It encompasses identity and access management (IAM), data protection, and device and network security and introduces trust through blockchain technology. This study provides a literature review of existing Zero Trust paradigms and contrasts them with cybersecurity solutions currently relevant to financial settings. The research adopts a mixed methods approach, combining extensive qualitative analysis through a literature review and assessment of security assumptions, threat modelling, and implementation strategies with quantitative evaluation using a prototype banking application for vulnerability scanning, security testing, and performance testing. The IAM component ensures robust authentication and authorisation processes, while device and network security measures protect against both internal and external threats. Data protection mechanisms maintain the confidentiality and integrity of sensitive information. Additionally, the blockchain-based trust component serves as an innovative layer to enhance security measures, offering both tamper-proof verification and increased integrity. Through analysis of potential threats and experimental evaluation of the Zero Trust model’s performance, the proposed framework offers financial institutions a comprehensive security architecture capable of effectively mitigating cyber threats and fostering enhanced consumer trust. © 2024 by the authors.
+KW  - blockchain
+KW  - data protection
+KW  - device and network security
+KW  - identity and access management
+KW  - Zero Trust
+PB  - Multidisciplinary Digital Publishing Institute (MDPI)
+SN  - 20799292 (ISSN)
+LA  - English
+J2  - Electronics (Switzerland)
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85187898171
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 83
+N1  - Correspondence Address: C. Daah; School of Computer Science, Artificial Intelligence and Electronics, Faculty of Engineering and Digital Technologies, University of Bradford, Bradford, BD7 1DP, United Kingdom
+ER  -
+

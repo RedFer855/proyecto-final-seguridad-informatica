@@ -1,0 +1,210 @@
+TY  - CONF
+AU  - Saputra, E.W.
+AU  - Suroso, M.F.H.
+AU  - Suroso, J.S.
+TI  - A Real-Time Cybersecurity Monitoring Framework Using SIEM and Honeypot: Implementation in BUMN Bank
+PY  - 2025
+T2  - 2025 13th International Conference on Orange Technology, ICOT 2025
+DO  - 10.1109/ICOT68409.2025.11425235
+UR  - https://www.scopus.com/pages/publications/105035830344?origin=resultslist
+AD  - Pradita University, Department Information Technology, Tangerang, Indonesia
+AB  - As the digital transformation of banking services accelerates, cyber threats have become a critical risk for financial institutions such as BUMN Bank. This study aims to design and implement a real-time cybersecurity monitoring framework that integrates Security Information and Event Management (SIEM) and honeypot technologies to enhance early threat detection and response. The proposed framework employs the Wazuh SIEM platform to aggregate, correlate, and analyze logs from various critical assets, while Cowrie and Dionaea honeypots act as decoy systems that capture attacker behaviors and generate threat intelligence. Data collected from honeypots are fed into the SIEM to enrich correlation rules and improve detection accuracy. Experimental testing using simulated attacks - such as brute force, port scanning, SQL injection, and DDoS - demonstrated the framework's ability to detect threats within 2-7 seconds with high accuracy. The resulting framework provides centralized visibility, early alerts, and actionable intelligence, enabling organizations to transition from reactive to proactive cybersecurity strategies.  © 2025 IEEE.
+KW  - Banking Security
+KW  - Cybersecurity
+KW  - Honeypot
+KW  - Real-Time Monitoring
+KW  - SIEM
+KW  - Threat Detection
+KW  - Artificial intelligence
+KW  - Cybersecurity
+KW  - Denial-of-service attack
+KW  - Information management
+KW  - Network security
+KW  - Banking security
+KW  - Banking services
+KW  - Cyber security
+KW  - Digital transformation
+KW  - Honeypots
+KW  - Monitoring frameworks
+KW  - Real time monitoring
+KW  - Real- time
+KW  - Security information and event managements
+KW  - Threat detection
+KW  - Banking
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 979-833158183-1 (ISBN)
+LA  - English
+J2  - Int. Conf. Orange Technol., ICOT
+M3  - Conference paper
+DB  - Scopus
+N1  - EID: 2-s2.0-105035830344
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 0
+N1  - Correspondence Address: E.W. Saputra; Pradita University, Department Information Technology, Tangerang, Indonesia
+N1  - Conference name: 2025 13th International Conference on Orange Technology, ICOT 2025
+N1  - Conference date: 1 December 2025 through 3 December 2025
+N1  - Conference code: 221280
+ER  -
+
+TY  - CONF
+AU  - Samonte, M.J.C.
+AU  - Dorado, P.L.F.
+AU  - Dulay, J.B.M.
+AU  - Leyva, A.M.M.
+TI  - Enhancing Threat Detection in Financial Institutions with AI-Driven Security Information and Event Management Integration
+PY  - 2024
+T2  - 2024 4th International Conference on Computer Systems, ICCS 2024
+SP  - 85
+EP  - 92
+DO  - 10.1109/ICCS62594.2024.10795830
+UR  - https://www.scopus.com/pages/publications/85215796087?origin=resultslist
+AD  - School of Information Technology, Mapua University, Makati City, Philippines
+AB  - In today's technological era, the financial industry relies mainly on modern digital technologies, making it a significant target for cyber-attacks. This paper investigates the critical role of Security Information and Event Management (SIEM) systems in improving cybersecurity at financial institutions. While excellent at accumulating and analyzing security events from diverse sources, traditional SIEM solutions are limited in their ability to confront sophisticated and developing cyber threats. Thus, integrating Artificial Intelligence (AI) into SIEM systems represents a significant development as it boosts its capabilities through machine learning algorithms, realtime threat identification, and predictive analytics. Consequently, this increases threat detection accuracy, reduces false positives, and allows more proactive mitigation of possible security breaches. Hence, this study explores the impact and benefits of AI-enhanced SIEM systems in financial institutions, emphasizing their capacity to provide strong cybersecurity measures. In addition, it also provides a comprehensive analysis of the current threat landscape, traditional cybersecurity methods, and the rising role of AI in SIEM technology, shedding light on the future of cybersecurity in the financial industry.  © 2024 IEEE.
+KW  - artificial intelligence
+KW  - cybersecurity
+KW  - financial institutions
+KW  - security information and event management
+KW  - Cyber attacks
+KW  - Decentralized finance
+KW  - Phishing
+KW  - Cyber security
+KW  - Cyber-attacks
+KW  - Digital technologies
+KW  - Financial industry
+KW  - Financial institution
+KW  - Management integration
+KW  - Security events
+KW  - Security information and event management systems
+KW  - Security information and event managements
+KW  - Threat detection
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 979-835036634-1 (ISBN)
+LA  - English
+J2  - Int. Conf. Comput. Syst., ICCS
+M3  - Conference paper
+DB  - Scopus
+N1  - EID: 2-s2.0-85215796087
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 3
+N1  - Conference name: 4th International Conference on Computer Systems, ICCS 2024
+N1  - Conference date: 20 September 2024 through 22 September 2024
+N1  - Conference code: 205401
+ER  -
+
+TY  - JOUR
+AU  - Hassan, M.A.
+AU  - Shukur, Z.
+AU  - Mohd, M.
+TI  - Penetration Testing on Malaysia Popular e-Wallets and m-Banking Apps
+PY  - 2022
+T2  - International Journal of Advanced Computer Science and Applications
+VL  - 13
+IS  - 5
+SP  - 692
+EP  - 703
+DO  - 10.14569/IJACSA.2022.0130580
+UR  - https://www.scopus.com/pages/publications/85131426733?origin=resultslist
+AD  - Center for Cyber Security, Faculty of Information Technology National University Malaysia (UKM), Selangor, Bangi, 43600, Malaysia
+AB  - e-Wallets and m-banking apps became more and more popular in the developed world, approaching a point of tipping. This can be due to the global use of big and small merchants of paying equipment and the ubiquity of e-wallet and m-banking apps adoption. Many consumers are using e-wallets and m-banking apps that can be an effective cybercrime option. e-Wallets and m-banking apps allow financial transactions via smartphones that give cybercriminals a lucrative opportunity. Mobile technology has become increasingly mainstream and continually strengthening, with the focus on mobile apps protection and forensic analysis developing. In this paper, the security aspect of five popular e-wallets in Malaysia were analyzed. This paper also provides a security analysis of another five leading m-banking apps. The security analysis is based on a security principle that is recommended by Open Web Application Security (OWASP) under Mobile Security Testing Guide (MSTG) and Mobile Security Threats (MST). The static analysis has been done by using three mobile application-testing tools. This study included a variation of vulnerability scanning, code review and, most significantly, penetration testing. Each app complied with the security requirement, but their security features and characteristics, such as encryption, security protocols, and app services, are different to each other. This study was carried out using a DELL computer with Intel Core i7 CPU, 3.40 GHz CPU, 6 GB RAM. Finally, the results revealed the secure e-wallet and m-banking apps among the selected apps. © 2022. International Journal of Advanced Computer Science and Applications.All Rights Reserved
+KW  - Android
+KW  - E-wallet
+KW  - Electronic payments
+KW  - M-banking
+KW  - Security analysis
+KW  - Static analysis
+KW  - Android (operating system)
+KW  - Cryptography
+KW  - Cybersecurity
+KW  - Mobile security
+KW  - Network security
+KW  - Static analysis
+KW  - Android
+KW  - Cyber-crimes
+KW  - E-wallet
+KW  - Electronic payment
+KW  - Financial transactions
+KW  - Global use
+KW  - M-banking
+KW  - Malaysia
+KW  - Penetration testing
+KW  - Security analysis
+KW  - Security systems
+PB  - Science and Information Organization
+SN  - 2158107X (ISSN)
+LA  - English
+J2  - Intl. J. Adv.  Comput. Sci. Appl.
+M3  - Article
+DB  - Scopus
+N1  - EID: 2-s2.0-85131426733
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 7
+N1  - Funding details: Malaysia Ministry of Education, Universiti Kebangsaan Malaysia, (FRGS/1/2021/ICT02/UKM/ 02/1, KKP 2020/UKM-UKM/4/3)
+N1  - Funding text 1: ACKNOWLEDGMENT This research was funded by the Malaysia Ministry of Education, Universiti Kebangsaan Malaysia, under grants, KKP 2020/UKM-UKM/4/3 and FRGS/1/2021/ICT02/UKM/ 02/1.
+ER  -
+
+TY  - CONF
+AU  - Minn, W.
+AU  - Phan, P.
+AU  - Malviya, V.K.
+AU  - Adolphi, B.
+AU  - Tun, Y.N.
+AU  - Treichl, H.B.
+AU  - Ching, A.
+AU  - Shar, L.K.
+AU  - Lo, D.
+TI  - Virtualization-based Penetration Testing Study for Detecting Accessibility Abuse Vulnerabilities in Banking Apps in East and Southeast Asia
+PY  - 2025
+T2  - Proceedings - Asia-Pacific Software Engineering Conference, APSEC
+SP  - 967
+EP  - 972
+DO  - 10.1109/APSEC66846.2025.00111
+UR  - https://www.scopus.com/pages/publications/105035171305?origin=resultslist
+AD  - Singapore Management University, Singapore
+AD  - i-Sprint Innovations Pte. Ltd, Singapore
+AD  - MIE-SPPU Institute of Higher Education, Qatar
+AD  - Promon, Germany
+AD  - Promon, Norway
+AB  - Android banking applications have revolutionized financial management by allowing users to perform various financial activities through mobile devices. However, this convenience has attracted cybercriminals who exploit security vulnerabilities to access sensitive financial data. FjordPhantom, a malware identified by our industry collaborator, uses virtualization and hooking to bypass the detection of malicious accessibility services, allowing it to conduct keylogging, screen scraping, and unauthorized data access. This malware primarily affects banking and finance apps across East and Southeast Asia region where our industry partner's clients are primarily based in. It requires users to be deceived into installing a secondary malicious component and activating a malicious accessibility service. In our study, we conducted an empirical study on the susceptibility of banking apps in the region to FjordPhantom, analyzed the effectiveness of protective measures currently implemented in those apps, and discussed ways to detect and prevent such attacks by identifying and mitigating the vulnerabilities exploited by this malware. © 2025 IEEE.
+KW  - Android apps
+KW  - Banking apps
+KW  - Industry practice
+KW  - Privacy
+KW  - Security
+KW  - Android (operating system)
+KW  - Android malware
+KW  - Banking
+KW  - Mobile applications
+KW  - Mobile security
+KW  - Network security
+KW  - Virtual reality
+KW  - Virtualization
+KW  - Android apps
+KW  - Banking app
+KW  - East Asia
+KW  - Industry practices
+KW  - Malwares
+KW  - Penetration testing
+KW  - Privacy
+KW  - Security
+KW  - Southeast Asia
+KW  - Virtualizations
+KW  - Data privacy
+A2  - Zhang T.
+A2  - Luo X.
+A2  - Keung J.
+A2  - Choi E.
+PB  - IEEE Computer Society
+SN  - 15301362 (ISSN); 979-833156653-1 (ISBN)
+LA  - English
+J2  - Proc. Asia Pac. Softw. Eng. Conf. APSEC
+M3  - Conference paper
+DB  - Scopus
+N1  - EID: 2-s2.0-105035171305
+N1  - Export Date: 27 November 2026
+N1  - Cited By: 0
+N1  - Correspondence Address: ; ; ; 
+N1  - Conference name: 32nd Asia-Pacific Software Engineering Conference, APSEC 2025
+N1  - Conference date: 2 December 2025 through 5 December 2025
+N1  - Conference code: 221031
+ER  -
+
