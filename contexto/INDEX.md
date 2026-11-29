@@ -49,3 +49,4 @@ De la bitácora, solo las 3 sesiones más recientes; el resto está en contexto/
 ## 85-entrega — El informe: estructura de 14 secciones, reparto por roles y entrega en Moodle
 
 - [[estructura-del-informe]] · entrega · borrador · 2026-11-28 — Las 14 secciones obligatorias con los artículos, normas, leyes y cifras ya verificados que alimentan cada una, y el calendario hasta la entrega del 2026-12-02.
+- [[hipotesis-del-proyecto-2026-11-28]] · entrega · borrador · 2026-11-28 — El primer borrador completo del informe y del modelo (14 secciones, 12 puntos) se arma sobre fuentes ya verificadas; lo propio (riesgos, arquitectura, políticas, diagramas) se prueba en piloto antes del 2026-12-02.

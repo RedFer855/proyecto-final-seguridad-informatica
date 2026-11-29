@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qué se entregaría y para qué: un modelo de ciberseguridad para un banco hondureño, escrito y defendido en cuatro días</title>
+<!--
+  Plantilla fija del resumen científico. No se edita a mano ni la edita el agente:
+  el contenido entra solo por scripts/render.js desde el .md. Cambiar el diseño = cambiar este archivo.
+-->
+<style>
+  :root {
+    --paper: #fdfcf9;
+    --desk: #ebe8e1;
+    --ink: #1c1b19;
+    --muted: #625d55;
+    --rule: #d8d2c6;
+    --soft: #f4f0e8;
+    --accent: #8f3a14;
+    --accent-soft: #f5e9e1;
+    --ok: #2e6a3c;
+    --ok-soft: #e9f3eb;
+    --no: #9a2d2d;
+    --no-soft: #f8eaea;
+    --serif: "Charter", "Bitstream Charter", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+    --sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    --mono: "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--desk); }
+  body {
+    margin: 0; padding: 48px 20px 120px;
+    font-family: var(--serif); font-size: 17.5px; line-height: 1.62; color: var(--ink);
+    -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  }
+  article {
+    max-width: 840px; margin: 0 auto; background: var(--paper);
+    padding: 64px 76px 56px; border-radius: 4px;
+    box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 12px 40px rgba(60,50,30,.10);
+  }
+
+  /* Cabecera */
+  .eyebrow {
+    font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--accent); margin: 0 0 18px;
+    display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
+  }
+  .eyebrow .status {
+    color: var(--muted); border: 1px solid var(--rule); border-radius: 20px;
+    padding: 2px 10px; letter-spacing: .08em; font-weight: 500;
+  }
+  h1 {
+    font-size: 2.15rem; line-height: 1.18; font-weight: 600; letter-spacing: -.012em;
+    margin: 0 0 14px; text-wrap: balance;
+  }
+  .dek { font-size: 1.12rem; color: var(--muted); margin: 0 0 22px; font-style: italic; }
+  .byline {
+    font-family: var(--sans); font-size: 13.5px; color: var(--muted);
+    padding: 12px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+    margin: 0 0 26px;
+  }
+  .byline em { font-style: normal; }
+  nav.toc {
+    font-family: var(--sans); font-size: 13px; margin: 0 0 34px;
+    display: flex; flex-wrap: wrap; gap: 6px 18px;
+  }
+  nav.toc a { color: var(--muted); text-decoration: none; }
+  nav.toc a:hover { color: var(--accent); }
+  nav.toc b { color: var(--accent); font-weight: 600; margin-right: 4px; }
+
+  /* Resumen */
+  section.abstract {
+    background: var(--soft); border-left: 3px solid var(--accent);
+    padding: 20px 26px 8px; margin: 0 0 40px; border-radius: 0 3px 3px 0;
+  }
+  section.abstract h2 {
+    font-family: var(--sans); font-size: 12px; font-weight: 700; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--accent); margin: 0 0 8px;
+  }
+  section.abstract p { font-size: 1rem; }
+
+  /* Secciones */
+  section { margin: 0 0 38px; }
+  h2 {
+    font-size: 1.38rem; font-weight: 600; margin: 0 0 14px; line-height: 1.3;
+    display: flex; align-items: baseline; gap: 12px;
+  }
+  h2 .num {
+    font-family: var(--sans); font-size: .8rem; font-weight: 700; color: var(--accent);
+    min-width: 26px; height: 26px; border: 1.5px solid var(--accent); border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center; transform: translateY(-2px);
+  }
+  h3 { font-size: 1.1rem; margin: 22px 0 8px; }
+  p { margin: 0 0 14px; hyphens: auto; }
+  ol, ul { margin: 0 0 14px; padding-left: 1.4em; }
+  li { margin: 0 0 8px; padding-left: 4px; }
+  ol li::marker { color: var(--accent); font-family: var(--sans); font-weight: 700; font-size: .9em; }
+  ul li::marker { color: var(--accent); }
+  strong { font-weight: 650; }
+  a { color: var(--accent); }
+  code {
+    font-family: var(--mono); font-size: .82em; background: #f0ece4;
+    padding: 1px 5px; border-radius: 3px; white-space: nowrap;
+  }
+  cite {
+    font-family: var(--sans); font-style: normal; font-size: 11.5px; font-weight: 600;
+    color: var(--accent); background: var(--accent-soft); border-radius: 3px;
+    padding: 1px 6px; white-space: nowrap; vertical-align: 1px;
+  }
+  .nota {
+    font-family: var(--sans); font-size: .82em; color: var(--ink);
+    border-bottom: 1px dotted var(--muted); white-space: nowrap;
+  }
+
+  /* Tablas estilo "booktabs" */
+  .table-wrap { overflow-x: auto; margin: 4px 0 18px; }
+  table {
+    width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 14px; line-height: 1.45;
+    border-top: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink);
+  }
+  thead th {
+    text-align: left; font-weight: 650; font-size: 12.5px; letter-spacing: .02em;
+    padding: 9px 10px; border-bottom: 1px solid var(--ink); vertical-align: bottom;
+  }
+  tbody td { padding: 9px 10px; vertical-align: top; border-bottom: 1px solid #ece7dd; }
+  tbody tr:last-child td { border-bottom: 0; }
+  tbody td:first-child { font-weight: 600; }
+  table cite { font-size: 10.5px; }
+
+  /* Decisiones */
+  table.decisiones td:first-child { color: var(--accent); white-space: nowrap; }
+  table.decisiones tr.aprobada { background: var(--ok-soft); }
+  table.decisiones tr.rechazada { background: var(--no-soft); }
+  .veredicto { display: flex; gap: 6px; flex-wrap: nowrap; }
+  .veredicto button {
+    font: 600 12px var(--sans); border-radius: 20px; padding: 5px 11px; cursor: pointer;
+    background: transparent; border: 1.5px solid var(--rule); color: var(--muted); white-space: nowrap;
+  }
+  .veredicto button.si:hover, tr.aprobada .veredicto button.si { border-color: var(--ok); color: #fff; background: var(--ok); }
+  .veredicto button.no:hover, tr.rechazada .veredicto button.no { border-color: var(--no); color: #fff; background: var(--no); }
+  .chip {
+    font: 600 12px var(--sans); border-radius: 20px; padding: 4px 10px; white-space: nowrap;
+    background: var(--soft); color: var(--muted);
+  }
+  .chip.si { background: var(--ok); color: #fff; }
+  .chip.no { background: var(--no); color: #fff; }
+
+  /* Términos del glosario dentro del texto */
+  abbr.term {
+    text-decoration: none; border-bottom: 1.5px dotted var(--accent); cursor: help;
+  }
+
+  /* Glosario */
+  section.glos { border-top: 1px solid var(--rule); padding-top: 22px; }
+  dl.glosario {
+    margin: 0; display: grid; grid-template-columns: minmax(150px, 30%) 1fr; column-gap: 22px;
+    font-size: .96rem;
+  }
+  dl.glosario dt {
+    font-family: var(--sans); font-weight: 650; font-size: .86rem; color: var(--accent);
+    padding: 9px 0 0; border-top: 1px solid #ece7dd;
+  }
+  dl.glosario dd { margin: 0; padding: 8px 0 9px; border-top: 1px solid #ece7dd; }
+  dl.glosario dt:first-of-type, dl.glosario dd:first-of-type { border-top: 0; }
+  @media (max-width: 720px) {
+    dl.glosario { grid-template-columns: 1fr; }
+    dl.glosario dd { border-top: 0; padding-top: 2px; }
+  }
+
+  /* Relaciones */
+  section.refs { border-top: 1px solid var(--rule); padding-top: 22px; }
+  section.refs h2 { font-size: 1.05rem; }
+  section.refs li { font-size: .95rem; }
+
+  footer {
+    font-family: var(--sans); font-size: 12px; color: var(--muted);
+    border-top: 1px solid var(--rule); padding-top: 14px; margin-top: 8px;
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  }
+
+  /* Barra de veredictos */
+  .barra {
+    position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%);
+    background: var(--ink); color: #fff; font-family: var(--sans); font-size: 13px;
+    border-radius: 30px; padding: 8px 8px 8px 18px; display: flex; align-items: center; gap: 12px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.25); z-index: 10; white-space: nowrap;
+  }
+  .barra button {
+    font: 600 12.5px var(--sans); border: 0; border-radius: 20px; padding: 7px 14px; cursor: pointer;
+    background: #fff; color: var(--ink);
+  }
+  .barra button.sec { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.35); }
+  .barra .ok { color: #9fd3a9; }
+
+  @media (max-width: 720px) {
+    body { padding: 0 0 110px; font-size: 16.5px; }
+    article { padding: 32px 22px; border-radius: 0; }
+    h1 { font-size: 1.7rem; }
+  }
+  @media print {
+    @page { size: A4; margin: 18mm 16mm; }
+    html, body { background: #fff; padding: 0; }
+    article { box-shadow: none; padding: 0; max-width: none; }
+    .barra, nav.toc { display: none; }
+    .veredicto button { border-color: #bbb; }
+    section, table { break-inside: avoid-page; }
+  }
+</style>
+</head>
+<body data-fuente="hipotesis-del-proyecto-2026-11-28.md">
+<article>
+  <header>
+    <p class="eyebrow"><span>Banco Protección Financiera · 2026-11-28</span><span class="status">borrador</span></p>
+    <h1>Qué se entregaría y para qué: un modelo de ciberseguridad para un banco hondureño, escrito y defendido en cuatro días</h1>
+    <p class="dek">El primer borrador completo del informe y del modelo (14 secciones, 12 puntos) se arma sobre fuentes ya verificadas; lo propio (riesgos, arquitectura, políticas, diagramas) se prueba en piloto antes del 2026-12-02.</p>
+    <p class="byline">Grupo 2 · 2026-11-28 · Hipótesis: nada de esto se ha probado todavía · Fuentes: <span class="nota" title="caso-grupo-2-banco">caso-grupo-2-banco</span>, <span class="nota" title="estructura-del-informe">estructura-del-informe</span>, <span class="nota" title="marco-legal-honduras">marco-legal-honduras</span>, <span class="nota" title="cifras-fraude-y-banca-digital">cifras-fraude-y-banca-digital</span>, <span class="nota" title="normas-internacionales">normas-internacionales</span>, <span class="nota" title="auditoria-de-fuentes">auditoria-de-fuentes</span>, <span class="nota" title="abierta">abierta</span></p>
+    <nav class="toc"><a href="#s1"><b>1</b>Qué queremos lograr</a><a href="#s2"><b>2</b>Cómo funcionaría el prototipo</a><a href="#s3"><b>3</b>Tecnologías y para qué sirve cada una</a><a href="#s4"><b>4</b>Las ideas que lo hacen funcionar</a><a href="#s5"><b>5</b>Cómo se vería terminado</a><a href="#s6"><b>6</b>Qué no sabemos todavía</a><a href="#s7"><b>7</b>Qué probar primero</a><a href="#s8">Glosario</a><a href="#s9">Relaciones</a></nav>
+  </header>
+  <section class="abstract" id="s0"><h2>Resumen</h2><p>El docente pide un modelo integral de ciberseguridad para un banco ficticio con banca en línea, app móvil, tarjetas y 15 sucursales. Ya está reunida y comprobada la base de datos y normas: 25 artículos, 8 normas, la ley hondureña y las cifras de fraude. Falta lo que ninguna fuente entrega: la <abbr class="term" title="tabla que ordena los riesgos por probabilidad e impacto.">matriz de riesgos</abbr>, la arquitectura, las políticas y los diagramas del banco. La apuesta es un informe de 35 a 50 páginas, armado por secciones sobre esas fuentes, con un piloto de cada pieza propia antes de repetirla, y entregado el 2026-12-02.</p></section>
+<section class="" id="s1"><h2><span class="num">1</span>Qué queremos lograr</h2><p>El docente pide 14 secciones, 12 puntos, mínimo 10 artículos <abbr class="term" title="base de datos de revistas y congresos científicos revisados por pares.">Scopus</abbr> (base de revistas científicas) y 5 normas, bibliografía APA 7 y piezas propias: diagramas, matrices de riesgo y políticas [caso-grupo-2-banco]. El repo ya supera los mínimos: 25 artículos y 8 normas internacionales, más el marco legal hondureño [caso-grupo-2-banco]. El proyecto responde con un modelo donde cada decisión de diseño cita una norma o un artículo, y cada cifra lleva su estado de verificación [ADR-001-repo-de-investigacion-con-contexto].</p></section>
+<section class="" id="s2"><h2><span class="num">2</span>Cómo funcionaría el prototipo</h2><ol><li><strong>Partir del caso.</strong> El banco tiene fraudes electrónicos, phishing, intentos de acceso a cuentas, filtración de datos y servidores vulnerables; de ahí salen los 12 puntos [caso-grupo-2-banco].</li><li><strong>Asignar fuentes por sección.</strong> Cada una de las 14 secciones ya tiene sus artículos, normas, leyes y cifras [estructura-del-informe].</li><li><strong>Escribir primero lo que ya tiene respaldo.</strong> Secciones 1 a 6: introducción, problema, objetivos, justificación, marco teórico y síntesis de los 25 artículos [estructura-del-informe].</li><li><strong>Construir lo propio sobre supuestos declarados.</strong> Diagnóstico del banco, <abbr class="term" title="tabla que ordena los riesgos por probabilidad e impacto.">matriz de riesgos</abbr>, diagramas y políticas. No hay datos reales del banco, así que se describen como supuestos (propuesto) [caso-grupo-2-banco].</li><li><strong>Diseñar controles con plazos reales.</strong> La propuesta y la arquitectura usan los controles de las normas y los plazos de la regulación hondureña, por ejemplo avisar a la <abbr class="term" title="Comisión Nacional de Bancos y Seguros, que regula a los bancos en Honduras.">CNBS</abbr> en 2 horas [marco-legal-honduras].</li><li><strong>Escribir políticas y el equipo de respuesta a incidentes.</strong> El <abbr class="term" title="equipo que detecta, responde y se recupera de incidentes de seguridad.">CSIRT</abbr> (equipo que atiende ataques) sigue la guía <abbr class="term" title="instituto de normas de Estados Unidos; publica guías como el marco CSF 2.0 y las guías SP 800.">NIST</abbr> SP 800-61r3 y la destrucción de datos sigue NIST SP 800-88r2 <cite>normas-internacionales</cite>.</li><li><strong>Ensamblar.</strong> Zotero (gestor de citas) genera la bibliografía APA 7, se arma el documento maestro y se sube a Moodle [estructura-del-informe].</li><li><strong>Defender.</strong> Cada integrante responde por sus dos puntos, sabiendo qué cifras son comprobadas y cuáles de prensa [caso-grupo-2-banco] [auditoria-de-fuentes].</li></ol></section>
+<section class="" id="s3"><h2><span class="num">3</span>Tecnologías y para qué sirve cada una</h2><div class="table-wrap"><table><thead><tr><th>Tecnología o norma</th><th>Para qué</th><th>Por qué esta</th><th>Estado</th><th>Fuente</th></tr></thead><tbody><tr><td><abbr class="term" title="modelo que no confía en ningún usuario ni equipo por defecto; todo se verifica en cada acceso.">Zero Trust</abbr> (confiar en nada por defecto)</td><td>Red y accesos del banco</td><td>Dos artículos sobre banca lo desarrollan</td><td>propuesto</td><td><cite>A-04</cite> <cite>A-05</cite></td></tr><tr><td><abbr class="term" title="protocolo que cifra la conexión entre el usuario y el banco.">TLS</abbr> 1.3 y certificados</td><td>Proteger datos en tránsito</td><td><abbr class="term" title="norma de seguridad de la industria de tarjetas de pago.">PCI DSS</abbr> 4.2.1 lo exige por redes públicas</td><td>verificado (norma)</td><td><cite>normas-internacionales</cite> <cite>A-01</cite></td></tr><tr><td>Cifrado AES + RSA</td><td>Proteger datos guardados y claves</td><td>Artículo sobre banca en línea</td><td>propuesto (solo resumen)</td><td><cite>A-02</cite></td></tr><tr><td>Doble factor (MFA)</td><td>Acceso a canales digitales y sistemas de tarjetas</td><td>Circular 008/2023 Art. 10 y PCI DSS 8.4.2</td><td>verificado</td><td>[marco-legal-honduras] <cite>normas-internacionales</cite></td></tr><tr><td>Certificados y firma electrónica</td><td>Comunicaciones seguras</td><td>Ley de Firmas Electrónicas; supervisa el Instituto de la Propiedad</td><td>verificado (ley); diseño propuesto</td><td>[marco-legal-honduras] <cite>A-20</cite></td></tr><tr><td><abbr class="term" title="central que junta las alertas de seguridad de muchos equipos.">SIEM</abbr> con Wazuh (central de alertas)</td><td>Monitorear dispositivos de red</td><td>Artículos sobre SIEM en bancos</td><td>propuesto (solo resumen)</td><td><cite>A-16</cite> <cite>A-17</cite></td></tr><tr><td>Segmentación de red, <abbr class="term" title="tecnologías para conectar sucursales por redes seguras.">SD-WAN, IPsec</abbr></td><td>Red entre 15 sucursales</td><td>ISO 27002 8.20 y 8.22</td><td>propuesto</td><td><cite>normas-internacionales</cite> <cite>A-23</cite></td></tr><tr><td>TIA-942-C</td><td>Centro de datos</td><td>Norma de diseño del punto 6</td><td>propuesto</td><td><cite>normas-internacionales</cite> <cite>A-21</cite></td></tr><tr><td><abbr class="term" title="guía de pruebas de seguridad para apps móviles.">OWASP MSTG</abbr> y escáneres de vulnerabilidades</td><td>Evaluar la app móvil y los servidores</td><td>Pruebas por terceros exigidas en GRD 793/2022 Art. 24</td><td>verificado (norma); herramientas propuestas</td><td>[marco-legal-honduras] <cite>A-08</cite> <cite>A-24</cite></td></tr><tr><td><abbr class="term" title="instituto de normas de Estados Unidos; publica guías como el marco CSF 2.0 y las guías SP 800.">NIST</abbr> SP 800-61r3</td><td>Ciclo de respuesta a incidentes</td><td>Guía vigente</td><td>verificado</td><td><cite>normas-internacionales</cite></td></tr><tr><td>NIST SP 800-88r2</td><td>Destrucción segura de datos</td><td>Guía vigente</td><td>verificado</td><td><cite>normas-internacionales</cite> <cite>A-25</cite></td></tr><tr><td>Zotero y APA 7</td><td>Bibliografía</td><td>Requisito del docente</td><td>propuesto (falta importar)</td><td>[caso-grupo-2-banco] [abierta]</td></tr></tbody></table></div></section>
+<section class="" id="s4"><h2><span class="num">4</span>Las ideas que lo hacen funcionar</h2><ul><li><strong>Cada dato con su estado:</strong> verificado en fuente oficial, informe sin reabrir, o prensa. Lo de prensa se cita &quot;según X, citado por Y&quot; o no se usa [ADR-001-repo-de-investigacion-con-contexto] [cifras-fraude-y-banca-digital].</li><li><strong>El banco responde por el 100 %</strong> si no aplicó los lineamientos de la Circular 008/2023 (Art. 20). Es el argumento central de la justificación [marco-legal-honduras].</li><li><strong>Los plazos reales ordenan el <abbr class="term" title="equipo que detecta, responde y se recupera de incidentes de seguridad.">CSIRT</abbr>:</strong> aviso a la <abbr class="term" title="Comisión Nacional de Bancos y Seguros, que regula a los bancos en Honduras.">CNBS</abbr> en 2 horas, reporte preliminar en 2 días hábiles, fraude cibernético al día hábil siguiente [marco-legal-honduras].</li><li><strong>No hay ley especial de datos personales vigente:</strong> la privacidad se apoya en la Constitución (Arts. 76, 100 y 182, que incluye el <abbr class="term" title="derecho a ver y corregir los datos personales que otros guardan sobre uno.">Hábeas Data</abbr>), el Art. 34 de la Ley del Sistema Financiero y las normas de la CNBS [marco-legal-honduras].</li><li><strong>Tres cifras fuertes para abrir:</strong> 23.7 % de quienes tienen cuenta sufrió un intento de fraude, reclamos por phishing de 297 a 1,435, y USD 6.3 millones por filtración en finanzas [cifras-fraude-y-banca-digital].</li><li><strong>Cuidado con lo derogado:</strong> los Arts. 275 y 403 del Código Penal ya no rigen y el Art. 272 se cita en su versión reformada [marco-legal-honduras].</li><li><strong>Sin citas textuales de lo no leído:</strong> 13 artículos solo tienen resumen, así que se citan sin páginas ni frases entre comillas [auditoria-de-fuentes].</li></ul></section>
+<section class="" id="s5"><h2><span class="num">5</span>Cómo se vería terminado</h2><p>Un documento maestro de 35 a 50 páginas con las 14 secciones, bibliografía APA 7, diagramas del centro de datos, de la red entre sucursales, de <abbr class="term" title="modelo que no confía en ningún usuario ni equipo por defecto; todo se verifica en cada acceso.">Zero Trust</abbr> y del <abbr class="term" title="central que junta las alertas de seguridad de muchos equipos.">SIEM</abbr>, una <abbr class="term" title="tabla que ordena los riesgos por probabilidad e impacto.">matriz de riesgos</abbr> y políticas completas en anexos [caso-grupo-2-banco] [estructura-del-informe]. Se sube a Moodle antes del 2026-12-02 a las 23:00 (el cierre es el 2026-12-03 a las 00:00). Después viene la defensa oral [caso-grupo-2-banco].</p></section>
+<section class="" id="s6"><h2><span class="num">6</span>Qué no sabemos todavía</h2><ul><li><strong>Reparto de roles:</strong> el plan propone 6 roles de 2 puntos cada uno, pero falta confirmarlo [abierta].</li><li><strong>Datos del banco:</strong> el caso es ficticio y no trae inventario de servidores, usuarios ni sucursales; el diagnóstico será de supuestos [caso-grupo-2-banco].</li><li><strong>Método de riesgos:</strong> el índice cita ISO 27005 y <abbr class="term" title="instituto de normas de Estados Unidos; publica guías como el marco CSF 2.0 y las guías SP 800.">NIST</abbr> CSF 2.0, pero ninguna nota decide cuál ordena la matriz [estructura-del-informe].</li><li><strong><abbr class="term" title="modelo que no confía en ningún usuario ni equipo por defecto; todo se verifica en cada acceso.">Zero Trust</abbr> y centro de datos:</strong> el modelo Zero Trust y la norma TIA-942-C se usan juntos, y ninguna nota explica cómo encajan [estructura-del-informe].</li><li><strong>Cifras de ataques en Honduras:</strong> no hay cifra oficial; Honduras no aparece en Kaspersky ni Fortinet, y el 1.8 millones viene de una empresa sin nombre vía prensa [cifras-fraude-y-banca-digital].</li><li><strong>Las 828:</strong> son casos registrados de estafas cotidianas según el Embajador de la UE, no &quot;delitos informáticos&quot; en general, y falta guardar URL y fecha [auditoria-de-fuentes] [abierta].</li><li><strong>Ley de datos:</strong> hay una propuesta de octubre de 2026 con texto no público; no se puede citar ningún artículo [marco-legal-honduras].</li><li><strong>Firmas electrónicas:</strong> no se comprobó que el inciso i) del Art. 27 siga vigente hoy [auditoria-de-fuentes].</li><li><strong>Plan original contra repo:</strong> el plan de trabajo original habla de 19 artículos y <abbr class="term" title="norma de seguridad de la industria de tarjetas de pago.">PCI DSS</abbr> 4.0; las notas dicen 25 y 4.0.1 [caso-grupo-2-banco] <cite>normas-internacionales</cite>.</li><li><strong>Zotero:</strong> los dos archivos de importación y las citas de normas y leyes aún no están cargados [abierta].</li></ul></section>
+<section class="" id="s7"><h2><span class="num">7</span>Qué probar primero</h2><div class="table-wrap"><table><thead><tr><th>#</th><th>Prueba</th><th>Qué confirma o rompe</th><th>Cómo se sabe que salió bien</th><th>Fuente</th></tr></thead><tbody><tr><td>P1</td><td>Confirmar el reparto de los 6 roles</td><td>Quién escribe qué; bloquea todo lo demás</td><td>Cada punto tiene responsable el 2026-11-29</td><td>[abierta]</td></tr><tr><td>P2</td><td>Importar a Zotero los dos archivos y las normas</td><td>Que la bibliografía APA 7 sale sin rehacer</td><td>Los 25 artículos y las normas importan sin errores</td><td>[abierta]</td></tr><tr><td>P3</td><td>Escribir las secciones 1 a 6</td><td>Que las fuentes alcanzan sin buscar más</td><td>Cada afirmación tiene su nota y el estado V o prensa</td><td>[estructura-del-informe]</td></tr><tr><td>P4</td><td><abbr class="term" title="tabla que ordena los riesgos por probabilidad e impacto.">Matriz de riesgos</abbr> piloto con 5 riesgos del caso</td><td>Qué método (ISO 27005 o <abbr class="term" title="instituto de normas de Estados Unidos; publica guías como el marco CSF 2.0 y las guías SP 800.">NIST</abbr> CSF) sirve</td><td>Cada riesgo con probabilidad, impacto, control y norma</td><td><cite>normas-internacionales</cite></td></tr><tr><td>P5</td><td>Un diagrama piloto: red entre sucursales</td><td>Que el formato de diagramas sirve para los otros tres</td><td>Se lee solo y muestra segmentación según ISO 27002 8.20 y 8.22</td><td><cite>normas-internacionales</cite></td></tr><tr><td>P6</td><td>Ensamblar un Word maestro con lo escrito</td><td>Longitud y formato APA 7</td><td>Al menos 35 páginas antes de las secciones 11 y 12</td><td>[caso-grupo-2-banco]</td></tr></tbody></table></div></section>
+<section class="glos" id="s8"><h2>Glosario</h2><dl class="glosario"><dt>Scopus</dt><dd>base de datos de revistas y congresos científicos revisados por pares.</dd><dt>CNBS</dt><dd>Comisión Nacional de Bancos y Seguros, que regula a los bancos en Honduras.</dd><dt>ISO/IEC 27001, 27002 y 27005</dt><dd>normas internacionales para gestionar la seguridad de la información, sus controles y sus riesgos.</dd><dt>PCI DSS</dt><dd>norma de seguridad de la industria de tarjetas de pago.</dd><dt>NIST</dt><dd>instituto de normas de Estados Unidos; publica guías como el marco CSF 2.0 y las guías SP 800.</dd><dt>TIA-942</dt><dd>norma para diseñar centros de datos.</dd><dt>Zero Trust</dt><dd>modelo que no confía en ningún usuario ni equipo por defecto; todo se verifica en cada acceso.</dd><dt>TLS</dt><dd>protocolo que cifra la conexión entre el usuario y el banco.</dd><dt>AES y RSA</dt><dd>dos formas de cifrar; AES usa una sola clave y RSA un par de claves.</dd><dt>MFA (doble factor)</dt><dd>pedir dos pruebas de identidad, por ejemplo clave y código.</dd><dt>PKI y certificado digital</dt><dd>sistema que emite documentos electrónicos que prueban quién es quién.</dd><dt>SIEM</dt><dd>central que junta las alertas de seguridad de muchos equipos.</dd><dt>CSIRT</dt><dd>equipo que detecta, responde y se recupera de incidentes de seguridad.</dd><dt>SD-WAN, IPsec</dt><dd>tecnologías para conectar sucursales por redes seguras.</dd><dt>OWASP MSTG</dt><dd>guía de pruebas de seguridad para apps móviles.</dd><dt>Hábeas Data</dt><dd>derecho a ver y corregir los datos personales que otros guardan sobre uno.</dd><dt>Matriz de riesgos</dt><dd>tabla que ordena los riesgos por probabilidad e impacto.</dd><dt>APA 7 y Zotero</dt><dd>formato de citas y programa que las organiza.</dd></dl></section>
+<section class="refs" id="s9"><h2>Relaciones</h2><ul><li><span class="nota" title="caso-grupo-2-banco">caso-grupo-2-banco</span> — lo que pide el docente</li><li><span class="nota" title="estructura-del-informe">estructura-del-informe</span> — fuente por sección y calendario</li><li><span class="nota" title="marco-legal-honduras">marco-legal-honduras</span> — leyes y normas CNBS comprobadas</li><li><span class="nota" title="cifras-fraude-y-banca-digital">cifras-fraude-y-banca-digital</span> — cifras con su estado</li><li><span class="nota" title="normas-internacionales">normas-internacionales</span> — controles por norma</li><li><span class="nota" title="auditoria-de-fuentes">auditoria-de-fuentes</span> — qué se comprobó</li><li><span class="nota" title="abierta">abierta</span> — pendientes que quedan</li></ul></section>
+  <footer><span>hipotesis-del-proyecto-2026-11-28.md</span><span>1496 palabras · generado el 2026-11-29</span></footer>
+</article>
+
+<div class="barra" id="barra" hidden>
+  <span id="cuenta"></span>
+  <button class="sec" id="imprimir" type="button">Imprimir</button>
+  <button id="copiar" type="button">Copiar veredictos</button>
+</div>
+
+<script>
+(function () {
+  var filas = Array.prototype.slice.call(document.querySelectorAll('tr[data-decision]'));
+  if (!filas.length) return;
+  var clave = 'resumen-cientifico:' + document.body.getAttribute('data-fuente');
+  var estado = {};
+  try { estado = JSON.parse(localStorage.getItem(clave) || '{}'); } catch (e) {}
+  var barra = document.getElementById('barra');
+  var interactivas = filas.filter(function (f) { return f.querySelector('.veredicto'); });
+  if (interactivas.length) barra.hidden = false;
+
+  function pintar() {
+    var hechas = 0;
+    interactivas.forEach(function (f) {
+      var v = estado[f.getAttribute('data-decision')];
+      f.classList.toggle('aprobada', v === 'aprobada');
+      f.classList.toggle('rechazada', v === 'rechazada');
+      if (v) hechas++;
+    });
+    document.getElementById('cuenta').innerHTML =
+      '<span class="' + (hechas === interactivas.length ? 'ok' : '') + '">' + hechas + ' de ' + interactivas.length + ' decididas</span>';
+    try { localStorage.setItem(clave, JSON.stringify(estado)); } catch (e) {}
+  }
+  interactivas.forEach(function (f) {
+    var id = f.getAttribute('data-decision');
+    f.querySelector('button.si').onclick = function () { estado[id] = estado[id] === 'aprobada' ? undefined : 'aprobada'; pintar(); };
+    f.querySelector('button.no').onclick = function () { estado[id] = estado[id] === 'rechazada' ? undefined : 'rechazada'; pintar(); };
+  });
+  document.getElementById('imprimir').onclick = function () { window.print(); };
+  document.getElementById('copiar').onclick = function () {
+    var txt = interactivas.map(function (f) {
+      var id = f.getAttribute('data-decision');
+      return id + ': ' + (estado[id] || 'sin decidir');
+    }).join('\n');
+    var b = this;
+    (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(
+      function () { b.textContent = 'Copiado'; setTimeout(function () { b.textContent = 'Copiar veredictos'; }, 1500); },
+      function () { window.prompt('Copia los veredictos:', txt); }
+    );
+  };
+  pintar();
+})();
+</script>
+</body>
+</html>

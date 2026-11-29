@@ -41,3 +41,4 @@ autor: fernando
 
 - [[caso-grupo-2-banco]] — lo que pide el docente
 - [[abierta]] — lo que falta antes de citar
+- [[hipotesis-del-proyecto-2026-11-28]] — cómo sería el primer borrador completo y qué probar primero
