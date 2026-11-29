@@ -55,6 +55,25 @@ Cada control propio del banco (secciones 9 a 11) debe apuntar a uno de estos con
 
 ## Estado de verificación
 
+### Correspondencia ISO/IEC 27001:2022 → NIST SP 800-53 Rev. 5 (mapeo OLIR del NIST)
+
+| Control ISO (Anexo A) | Controles NIST relacionados |
+| :-- | :-- |
+| A.5.3 Segregación de funciones | AC-5 |
+| A.5.15 Control de acceso | AC-3, AC-6 |
+| A.6.3 Concienciación y formación | AT-2 |
+| A.8.5 Autenticación segura | AC-7, IA-6 |
+| A.8.8 Vulnerabilidades técnicas | RA-5, SI-2 |
+| A.8.12 Prevención de fuga de datos | SC-7(10), PE-19 |
+| A.8.16 Monitoreo | SI-4 |
+| A.8.20 Seguridad de redes | SC-7, SC-8 |
+| A.8.22 Segregación de redes | AC-4, SC-7 |
+| A.8.24 Uso de criptografía | SC-12, SC-13, SC-17 |
+
+En la ISO 27002 los mismos controles llevan el número sin la "A." (6.3, 8.16, 8.20, 8.22, 8.24). Fuente: ficha OLIR 155 de
+csrc.nist.gov; el archivo descargado es una versión más nueva y su huella no coincide con la de la ficha. Para la defensa:
+los números se confirmaron en el mapeo oficial del NIST porque la ISO es una norma de pago.
+
 NIST verificado por Claude en csrc.nist.gov el 2026-11-28. Números de los controles ISO citados verificados el mismo día en el crosswalk oficial NIST SP 800-53 Rev. 5 → ISO/IEC 27001:2022 (OLIR); los títulos en español son traducción propia. ISO (resto), PCI DSS y TIA: informe de Gemini con enlace oficial,
 coherente con lo conocido; no reabierto (ver [[abierta]] P-006).
 

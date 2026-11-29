@@ -42,6 +42,9 @@ fuente oficial, sin reabrir · **Prensa** = solo nota de prensa.
 | Kaspersky: troyanos bancarios y malware por país (Honduras no figura): 2.12 M de intentos de troyanos bancarios y 592 M de malware en América Latina | sep. 2025 – sep. 2026 | Comunicados Kaspersky del 2026-11-11 y 2026-11-17 | V |
 | Fortinet: más de 360,000 millones de intentos de ciberataque en América Latina (sin cifra de Honduras) | 2022 | Comunicado Fortinet, 2023-02-27 | V |
 | ESET: Honduras con 51 % de adopción de antivirus, entre los países con menor adopción (Paraguay 49.5 %, Perú 58.5 %) | Ed. 2025 | ESET Security Report Latinoamérica 2025, p. 15 | V |
+| ESET, sector Banca/Finanzas: adopción de EDR 69.1 %, DLP 57.6 % y Threat Intelligence 37.6 %; es el sector que lidera la adopción de tecnologías avanzadas | Ed. 2026 | ESET Security Report Latinoamérica 2026, p. 10 | V |
+| ESET, total multisectorial: 73 % sufrió phishing; 52.7 % detectó ataques; 57 % usa MFA; 56.3 % usa IA para ataques | Ed. 2026 | Página oficial del informe (16 jul. 2026), leída por un agente; 52.7 % y 73 % también en el PDF | V (MFA e IA: solo página web) |
+| Kaspersky, Centroamérica y el Caribe: 592 M de intentos de malware en América Latina, de los que ~15.7 M en cinco países (R. Dominicana 4.2 M, Costa Rica 3.6 M, Guatemala 3.4 M, Panamá 3.3 M, El Salvador 1.2 M); móviles: ~195 mil (Panamá 83 mil, R. Dominicana 62 mil, Guatemala 23 mil, El Salvador 15 mil, Costa Rica 12 mil); troyanos bancarios: Panamá 11 mil, Guatemala 2,400, R. Dominicana 1,700, Costa Rica 500, El Salvador 300. **Honduras no figura en ninguno** | sep. 2025 – sep. 2026 | Comunicados Kaspersky del 2026-11-11, 11-17 y 11-24, leídos por un agente | V |
 | ESET 2026: 57.8 % del sector banca y finanzas detectó ciberataques (muestra con Honduras, sin desglose) | Ed. 2026 | ESET Security Report Latinoamérica 2026, p. 10 (el enlace del I-03 da 404; usar el PDF oficial). También: 79.6 % de phishing en Banca (p. 13) y 52.7 % total | V |
 
 ## Cifras de prensa (citar como "según X, citado por Y" o no usar)
@@ -51,6 +54,8 @@ fuente oficial, sin reabrir · **Prensa** = solo nota de prensa.
 | 828 casos registrados en 2025 (201 en 2021), de estafas cotidianas: fraude en línea, suplantación, falso soporte de WhatsApp, SIM swapping y estafas laborales | Tweet del Embajador de la UE en Honduras (@EUambHN, cuenta verificada). Citar "según el Embajador de la UE en Honduras", no como "delitos informáticos" en general. Falta guardar URL y fecha (P-015) |
 | 1.8 millones de intentos de ciberataque en Honduras (2024) | Proceso Digital (2026-11-28), citando a Hernán José Zepeda, quien lo atribuye a una empresa financiera sin nombre que lo compartió con Cyber Insights Report Honduras a mediados de 2025. Citar con toda la cadena o no usar |
 | 40 a 50 denuncias mensuales de delitos cibernéticos | El País, citando a la DPI (2026-05) |
+| Ataque al IHTT con pérdidas de hasta L 500,000 diarios y fallos durante varios meses (dicho por su extitular); 911 afectado unas 12 horas; incidentes en Hondutel en 2025 | Proceso Digital (2026-11-28), citando a Hernán José Zepeda |
+| El phishing es la modalidad de ciberataque más frecuente en Honduras; muchas instituciones no denuncian por miedo a perder clientes (subregistro) | Proceso Digital (2026-11-28), opinión de Hernán José Zepeda; no es dato medido |
 | Ransomware a la UMAPS (2024) | ransomware.live, sin confirmación oficial |
 | Intentos de ciberataque en Costa Rica, Panamá y Guatemala | CRHoy, Infobae y otros, citando a Fortinet o Check Point |
 
