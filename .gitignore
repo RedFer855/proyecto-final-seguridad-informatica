@@ -19,3 +19,10 @@ graphify-out/
 
 # --- Node ---
 node_modules/
+
+# Paquetes para NotebookLM (generados)
+notebooklm/
+
+# Material de terceros, solo local
+PROYECTO DE INVESTIGACION III PARCIAL.pdf
+normas_y_fuentes/*.docx
