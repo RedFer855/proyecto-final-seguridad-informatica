@@ -1,3 +1,5 @@
+> **Nota 2026-11-28:** este es el plan original. Los datos vigentes (25 artículos, PCI DSS v4.0.1, estado de verificación y pendientes) están en `contexto/`; el reparto de roles se decide en el pendiente P-014.
+
 # Proyecto de Investigación III Parcial — Seguridad Informática (UNICAH)
 
 ## Datos Generales de la Clase y Portada

@@ -40,7 +40,7 @@ Sí: `scopus_articulos/pdf/#11_Ksiezopolski_2026.pdf` (fuera de git).
 
 ## Estado de verificación
 
-Verificado: indexado en Scopus (EID 105046921785) con DOI. El aporte sale solo del resumen oficial. Para citar textualmente con página hace falta el PDF.
+Verificado: indexado en Scopus (EID 105046921785) con DOI. Hay PDF de texto completo en la carpeta local de PDF (no se versiona): se puede citar textualmente con página.
 
 ## Relaciones
 

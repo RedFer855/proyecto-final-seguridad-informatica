@@ -75,7 +75,7 @@ csrc.nist.gov; el archivo descargado es una versión más nueva y su huella no c
 los números se confirmaron en el mapeo oficial del NIST porque la ISO es una norma de pago.
 
 NIST verificado por Claude en csrc.nist.gov el 2026-11-28. Números de los controles ISO citados verificados el mismo día en el crosswalk oficial NIST SP 800-53 Rev. 5 → ISO/IEC 27001:2022 (OLIR); los títulos en español son traducción propia. ISO (resto), PCI DSS y TIA: informe de Gemini con enlace oficial,
-coherente con lo conocido; no reabierto (ver [[abierta]] P-006).
+coherente con lo conocido; sin reabrir en la fuente (estado I). PCI DSS v4.0.1: requisitos comprobados en el texto oficial el 2026-11-28 (ver [[auditoria-de-fuentes]]).
 
 ## Relaciones
 

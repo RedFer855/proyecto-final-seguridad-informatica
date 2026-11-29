@@ -72,7 +72,7 @@ fuente oficial, sin reabrir · **Prensa** = solo nota de prensa.
 
 ## Estado de verificación
 
-Comprobado por Claude el 2026-11-28 en los PDF y páginas oficiales. Lo marcado I o Prensa está en [[abierta]].
+Comprobado por Claude el 2026-11-28 en los PDF y páginas oficiales. Lo marcado I o Prensa se cita con su atribución o no se usa; lo que falta guardar está en [[abierta]] (P-015).
 
 ## Relaciones
 

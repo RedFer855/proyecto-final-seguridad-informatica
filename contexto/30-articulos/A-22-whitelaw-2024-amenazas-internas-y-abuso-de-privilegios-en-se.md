@@ -40,7 +40,7 @@ Sí: `scopus_articulos/pdf/#22_Whitelaw_2024.pdf` (fuera de git).
 
 ## Estado de verificación
 
-Verificado: indexado en Scopus (EID 85187393468) con DOI. El aporte sale solo del resumen oficial. Para citar textualmente con página hace falta el PDF.
+Verificado: indexado en Scopus (EID 85187393468) con DOI. Hay PDF de texto completo en la carpeta local de PDF (no se versiona): se puede citar textualmente con página.
 
 ## Relaciones
 

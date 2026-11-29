@@ -1,5 +1,7 @@
 # Resúmenes en español de los 14 artículos sin texto completo
 
+> **Nota 2026-11-28:** el artículo #11 (Księżopolski) ya tiene PDF; los que quedan solo con resumen son 13.
+
 **Fuente única:** el resumen (*abstract*) oficial de cada artículo en Scopus, tomado de `scopus_19_articulos_zotero.ris` y `scopus_6_articulos_extra.ris`. No se agregó nada que no esté en ese resumen.
 
 ## Cómo citar sin tener el PDF
@@ -70,8 +72,8 @@
   - Las nuevas tecnologías (nube, big data, IA y blockchain) traen retos importantes de privacidad y ciberseguridad.
   - **Retos principales:** integrar sistemas heredados, gestionar un cumplimiento que cambia, gestionar el riesgo de proveedores, mantener la confianza del cliente y mitigar riesgos emergentes.
   - Los bancos ven la privacidad y la ciberseguridad como clave para la ventaja competitiva, el cumplimiento y la confianza del cliente.
-  - **Estrategias:** controles de acceso robustos, monitoreo continuo de amenazas, capacitación del personal, cumplimiento con marcos de gobierno y cifrado de datos.
-- **Ejemplo de cita:** Entre los principales retos de privacidad y ciberseguridad que enfrentan los bancos están la integración de sistemas heredados, la gestión del riesgo de proveedores y la confianza del cliente, y las estrategias para enfrentarlos incluyen controles de acceso robustos, monitoreo continuo, capacitación y cifrado (Wang et al., 2024).
+  - **Estrategias:** controles de acceso fuertes, monitoreo continuo de amenazas, capacitación del personal, cumplimiento con marcos de gobierno y cifrado de datos.
+- **Ejemplo de cita:** Entre los principales retos de privacidad y ciberseguridad que enfrentan los bancos están la integración de sistemas heredados, la gestión del riesgo de proveedores y la confianza del cliente, y las estrategias para enfrentarlos incluyen controles de acceso fuertes, monitoreo continuo, capacitación y cifrado (Wang et al., 2024).
 
 ### #25 Cui et al. (2022): Borrado seguro de datos en discos SSD
 - **Qué hicieron:** Propusieron **ADS**, un esquema de sanitización (borrado seguro) para almacenamiento con memoria flash NAND (SSD).
