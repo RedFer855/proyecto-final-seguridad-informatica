@@ -34,8 +34,9 @@ cifras que solo vienen de prensa. Datos depurados en [[cifras-fraude-y-banca-dig
    reclamos de phishing **resueltos a favor del usuario**, no el total. El total de 2024 es 1,435.
 2. **Filas 6 y 7 (reclamos ante la CNBS): mezclan ediciones.** Usar solo la Tabla 48 del reporte 2026:
    61 (2022), 96 (2023), 89 (2024), 69 (2025).
-3. Las cifras de prensa (828 delitos informáticos en 2025, 1.8 millones de intentos, UMAPS, cifras por país de
-   Fortinet y Check Point) se citan como "según X, citado por Y" o no se usan.
+3. Las cifras de prensa (1.8 millones de intentos, UMAPS, cifras por país de Fortinet y Check Point) se citan como
+   "según X, citado por Y" o no se usan. Las 828 no son "delitos informáticos": son casos registrados de estafas
+   cotidianas, según el Embajador de la UE en Honduras (fuente primaria: su tweet).
 4. No hay cifras de Honduras en Kaspersky, Fortinet ni Check Point: no estimarlas.
 
 ### Qué decide y qué no decide

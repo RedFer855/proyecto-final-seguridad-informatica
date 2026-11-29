@@ -54,13 +54,17 @@ fuente oficial, sin reabrir · **N** = no verificado.
 | Norma | Dato | Estado |
 | :-- | :-- | :-- |
 | Ley del Sistema Financiero (Decreto 129-2004), Art. 34 | Responsabilidad civil, administrativa y penal por revelar información confidencial | V |
-| Constitución, Arts. 76, 100 y 182 (hábeas data) | Intimidad, secreto de comunicaciones, hábeas data | I |
-| Ley de Transparencia (Decreto 170-2006) | Datos personales confidenciales (aplica sobre todo al sector público) | I |
-| Protección de datos personales | **No hay ley especial vigente**; proyectos en trámite en 2026 | I (proyectos: N) |
-| Ley sobre Firmas Electrónicas (Decreto 149-2013) | Firma electrónica y certificados digitales | I |
+| Constitución, Art. 76 | Derecho al honor, a la intimidad personal, familiar y a la propia imagen | V |
+| Constitución, Art. 100 | Inviolabilidad y secreto de las comunicaciones, salvo resolución judicial | V |
+| Constitución, Art. 182 (reformado: Decreto 237-2012, ratificado por Decreto 10-2013, La Gaceta 33,086, 2013-03-27) | Garantía de Hábeas Corpus **y de Hábeas Data**: acceder a la información propia en bases de datos públicas o privadas y actualizarla, rectificarla o suprimirla | V |
+| Ley de Transparencia, Art. 3 num. 7, Arts. 24 y 25 | Define datos personales confidenciales; acceso solo por decreto judicial o a petición del titular; prohíbe obligar a entregar datos que causen daño. Obliga a instituciones públicas y a privados con fondos públicos, no a un banco privado en general | V (extractos del texto; el número de decreto no se vio) |
+| Protección de datos personales | **No hay ley especial vigente.** Hay una propuesta presentada en octubre de 2026 que incluye a los bancos; el documento no es público, así que no se cita ningún artículo | V (existe la propuesta, comprobado a mano); texto: N |
+| Ley Base del Sistema Nacional de Ciberseguridad | Proyecto presentado en mayo de 2026 por el diputado José Rolando Sabillón; no ha entrado al pleno. En 2018 hubo otra iniciativa que quedó engavetada | Prensa (Proceso Digital, 2026-11-28); no es ley |
+| Ley sobre Firmas Electrónicas (Decreto 149-2013, 2013-07-30; La Gaceta 33,301, 2013-12-11) | Firma electrónica y certificados digitales. **Supervisa:** la Dirección General de Propiedad Intelectual, del Instituto de la Propiedad (IP), como Autoridad Acreditadora (Art. 24): autoriza a las Autoridades Certificadoras, vela por su servicio, las audita y puede suspender o revocar su autorización | V |
+| Art. 27, inciso i), de esa ley (reformado por Decretos 33-2020 y 43-2020; La Gaceta 35,217 y 35,242) | Autoriza a las instituciones supervisadas por la CNBS a contratar con clientes por vía electrónica y a sustituir originales por imágenes electrónicas; los registros bancarios de operaciones electrónicas, según las normas de la CNBS, hacen prueba en juicios civiles. La CNBS regula el uso bancario, pero no es quien supervisa la firma electrónica | V |
 | Estrategia nacional y CSIRT nacional | Sin estrategia aprobada; CSIRT nacional en proceso (CONATEL, 2026-08-28) | V (página existe) |
 | CSIRT Financiero AHIBA | Existe y opera (csirtahiba.hn) | V (página existe) |
-| Convenio de Budapest | Según el informe, Honduras no es parte | N |
+| Convenio de Budapest | Honduras no está en efecto en el Convenio (no es parte) | V (comprobado a mano, 2026-11-28) |
 
 ## Qué cambia para el proyecto
 

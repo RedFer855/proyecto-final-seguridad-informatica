@@ -46,7 +46,7 @@ docente.
 | Riesgo | Probabilidad | Qué hacer |
 | :-- | :-- | :-- |
 | Citar un artículo derogado o con pena vieja | Media | Usar solo [[marco-legal-honduras]] |
-| Afirmar el estado del Convenio de Budapest sin comprobarlo | Media | Ver [[abierta]] P-001 |
+| Presentar la propuesta de ley de datos como ley vigente o citar sus artículos | Media | Es una propuesta de octubre de 2026, texto no público (ver [[auditoria-de-fuentes]]) |
 
 ### Bibliografía
 

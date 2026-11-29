@@ -29,10 +29,10 @@ Sale de [[I-01-normas-internacionales]]. Estado: **V** = verificado por Claude e
 
 | Norma | Versión vigente | Controles que se citan (punto) | Estado |
 | :-- | :-- | :-- | :-- |
-| ISO/IEC 27001 | 2022 (oct. 2022) + Amd 1:2024 | A.5.3 Segregación de funciones (7) · A.5.15 Control de acceso (3, 7) · A.8.5 Autenticación segura (3) · A.8.8 Vulnerabilidades técnicas (10) · A.8.12 Prevención de fuga de datos (12) | I |
-| ISO/IEC 27002 | 2022 (93 controles: 37/8/14/34) | 6.3 Concienciación (1, 2) · 8.16 Monitoreo (9) · 8.20 Seguridad de redes (8) · 8.22 Segregación de redes (8) · 8.24 Uso de criptografía (4) | I |
+| ISO/IEC 27001 | 2022 (oct. 2022) + Amd 1:2024 | A.5.3 Segregación de funciones (7) · A.5.15 Control de acceso (3, 7) · A.8.5 Autenticación segura (3) · A.8.8 Vulnerabilidades técnicas (10) · A.8.12 Prevención de fuga de datos (12) | V (números, vía mapeo NIST) |
+| ISO/IEC 27002 | 2022 (93 controles: 37/8/14/34) | 6.3 Concienciación (1, 2) · 8.16 Monitoreo (9) · 8.20 Seguridad de redes (8) · 8.22 Segregación de redes (8) · 8.24 Uso de criptografía (4) | V (números, vía mapeo NIST) |
 | ISO/IEC 27005 | 2022 (25 oct. 2022) | Gestión de riesgos alineada a ISO 31000 (2); cláusulas internas solo como P | I / P |
-| PCI DSS | v4.0.1 (11 jun. 2024) | 3.5.1 PAN ilegible (4) · 4.2.1 Cripto y certificados en tránsito (5) · 5.4.1 Anti-phishing (1) · 6.3.3 Parches críticos en 1 mes (10) · 8.4.2 MFA al CDE (3) | I |
+| PCI DSS | v4.0.1 (jun. 2024) | 3.5.1 PAN ilegible dondequiera que se almacene (4) · 4.2.1 Cripto fuerte y certificados válidos en tránsito por redes públicas (5) · 5.4.1 Mecanismos para detectar y proteger al personal contra phishing (1) · 6.3.3 Parches críticos en 1 mes desde su publicación (10) · 8.4.2 MFA para todo acceso no consola al CDE (3) | V |
 | NIST CSF | 2.0 (26 feb. 2024; 6 funciones, 22 categorías, 106 subcategorías) | ID.RA-01 (10) · PR.AA-03 (3) · PR.AT-01 (1) · PR.DS-02 (5) · DE.CM-01 (9) | I |
 | NIST SP 800-61 | Rev. 3 (abril 2025), reemplaza Rev. 2 (2012). Autores: Nelson, Rekhi, Souppaya, Scarfone | DE.CM-03, RS.AN-03, RS.CO-02, RS.MI-02, RC.RP-05 (11) | V |
 | NIST SP 800-88 | Rev. 2 (septiembre 2025), reemplaza Rev. 1 (2014). Autores: Chandramouli, Hibbard | Clear / Purge / Destroy, borrado criptográfico, certificado de sanitización (12) | V |
@@ -55,7 +55,7 @@ Cada control propio del banco (secciones 9 a 11) debe apuntar a uno de estos con
 
 ## Estado de verificación
 
-NIST verificado por Claude en csrc.nist.gov el 2026-11-28. ISO, PCI DSS y TIA: informe de Gemini con enlace oficial,
+NIST verificado por Claude en csrc.nist.gov el 2026-11-28. Números de los controles ISO citados verificados el mismo día en el crosswalk oficial NIST SP 800-53 Rev. 5 → ISO/IEC 27001:2022 (OLIR); los títulos en español son traducción propia. ISO (resto), PCI DSS y TIA: informe de Gemini con enlace oficial,
 coherente con lo conocido; no reabierto (ver [[abierta]] P-006).
 
 ## Relaciones
